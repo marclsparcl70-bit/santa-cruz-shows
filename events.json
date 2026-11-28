@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T14:32-08:00",
+ "updated": "2026-11-28T13:36-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -9,7 +9,7 @@
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "venue": "Rio Theatre",
@@ -19,7 +19,7 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 99
+   "count": 97
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -34,7 +34,7 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 60
+   "count": 59
   },
   {
    "venue": "Woodhouse",
@@ -44,12 +44,12 @@
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "venue": "Discretion Brewing",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "venue": "Mission West",
@@ -59,12 +59,12 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "venue": "UCSC Recital Hall",
@@ -89,7 +89,7 @@
   {
    "venue": "Henfling's Tavern",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "venue": "Ugly Mug",
@@ -99,7 +99,7 @@
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "venue": "Cork & Fork",
@@ -6214,6 +6214,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791216928405-R9VRJ9EFZX7XFMB6TCRY/image1.png"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "Absent Minds",
+   "date": "2026-11-28",
+   "time": "17:30",
+   "url": "https://reservations.elvaquerowinery.com/events/6adb8c9e9224c0cbe7eb45be",
+   "price": "$10",
+   "info": "Rock · Food: Chubby's Tacos!",
+   "image": "https://static.wixstatic.com/media/cc50de_cd7485b6944d4a6790a1e1a405709b16~mv2.png"
+  },
+  {
    "venue": "Cork & Fork",
    "title": "Vinny Johnson Blues Band - Kat’s Birthday Bash",
    "date": "2026-11-28",
@@ -6309,7 +6319,7 @@
    "date": "2026-11-28",
    "time": null,
    "url": "https://www.prekindle.com/event/79815-the-coffis-brothers-felton",
-   "price": "$22",
+   "price": "$30",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949007809525"
   },
@@ -6940,7 +6950,7 @@
    "time": "16:00",
    "url": "https://reservations.elvaquerowinery.com/events/6b0359ee6aefb6aa2ae6d927",
    "price": "$10",
-   "info": "Blues ",
+   "info": "Blues  · Food: Corralitos Pizza",
    "image": "https://static.wixstatic.com/media/cc50de_9df05b68c2434d1c9f0dce5bce708402~mv2.png"
   },
   {
@@ -8104,6 +8114,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948981082027"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "New Years Eve Party with El Brick",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b0a401365e2e1b7aae6d99c",
+   "price": "$10",
+   "info": "Rockabilly",
+   "image": "https://static.wixstatic.com/media/cc50de_7dc69ed3ba2a436d857bf526a2c2e25b~mv2.png"
+  },
+  {
    "venue": "Catalyst Main Room",
    "title": "New Year’s Eve Party",
    "date": "2026-12-31",
@@ -8962,6 +8982,16 @@
    "price": "$15",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1750962180563-SKSP4SP3TCF93KUGBCL3/thumbnail_Image.jpg"
+  },
+  {
+   "venue": "Catalyst Atrium",
+   "title": "The Sons of Champlin",
+   "date": "2027-01-31",
+   "time": "19:00",
+   "url": "https://catalystclub.com/event/the-sons-of-champlin/the-catalyst-atrium/santa-cruz-california/",
+   "price": "$52.38",
+   "info": "Doors: 6 pm Show: 7 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2021/05/Catalyst-Default-Event-Image.png"
   },
   {
    "venue": "Kuumbwa Jazz",
