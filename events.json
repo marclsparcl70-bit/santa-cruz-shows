@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-28T13:36-08:00",
+ "updated": "2026-11-29T13:35-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "venue": "Rio Theatre",
@@ -19,7 +19,7 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 97
+   "count": 95
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -34,22 +34,22 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 59
+   "count": 58
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "venue": "Discretion Brewing",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "venue": "Mission West",
@@ -59,12 +59,12 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "venue": "UCSC Recital Hall",
@@ -89,7 +89,7 @@
   {
    "venue": "Henfling's Tavern",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "venue": "Ugly Mug",
@@ -6515,10 +6515,10 @@
   },
   {
    "venue": "Cork & Fork",
-   "title": "Animal Shelter Adoption Fundraiser",
+   "title": "Ukulele Night",
    "date": "2026-12-03",
    "time": "18:00",
-   "url": "https://www.corkandforkcapitola.com/event-details-registration/animal-shelter-adoption-fundraiser",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/ukulele-night-21",
    "price": null,
    "info": null,
    "image": null
@@ -6542,6 +6542,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791743063519-HUETCZNZRAVU3903VOIC/StoryTellers+%238+SQ1+.jpg"
+  },
+  {
+   "venue": "The Sand Bar",
+   "title": "The John Michael Experience & Rawk This Way",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://thesandbarcapitola.com/event/the-john-michael-experience-rawk-this-way/",
+   "price": null,
+   "info": null,
+   "image": "https://thesandbarcapitola.com/wp-content/uploads/2026/11/IMG_3018.jpeg"
   },
   {
    "venue": "Ugly Mug",
@@ -6724,6 +6734,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1795643075171-ORVP8BF6LI395DZLTDEA/2-4.png"
   },
   {
+   "venue": "Cork & Fork",
+   "title": "Animal Shelter Rescue",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/animal-shelter-rescue",
+   "price": null,
+   "info": null,
+   "image": null
+  },
+  {
    "venue": "El Vaquero Winery",
    "title": "Case Sale Party with Billy Reese (Members)",
    "date": "2026-12-05",
@@ -6814,6 +6834,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1785091203857-2ZK54H2IDPTYGWG0UBC8/IMG_1120.jpg"
   },
   {
+   "venue": "The Crepe Place",
+   "title": "MUSIC OF THE WORLD With DROR SINAI AND FRIENDS",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://www.thecrepeplace.com/shows-list/music-of-the-wold-with-dror",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1762723892688-1WAT435ZJZ6UPJPDEG4T/dror.jpg"
+  },
+  {
    "venue": "UCSC Recital Hall",
    "title": "UCSC Chamber Singers",
    "date": "2026-12-05",
@@ -6832,16 +6862,6 @@
    "price": "$43.26",
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/08/the-expendables.jpeg"
-  },
-  {
-   "venue": "The Crepe Place",
-   "title": "Wisteria",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "url": "https://www.thecrepeplace.com/shows-list/splendor-thursday-september-24-8pm-10",
-   "price": "$10",
-   "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1781367069415-CPBPQ3JQ8CRGD81390H7/C9F17583-8B9C-4857-BC87-21700E1356DD.jpeg"
   },
   {
    "venue": "Catalyst Atrium",
@@ -7851,7 +7871,7 @@
    "url": "https://reservations.elvaquerowinery.com/events/6af5027806c5d47238ad22ec",
    "price": "$10",
    "info": "Originals · Food: Mattia Pizza",
-   "image": "https://static.wixstatic.com/media/cc50de_4c9b9a9ae1114c8f8695d22c4f791e13~mv2.png"
+   "image": "https://static.wixstatic.com/media/cc50de_7b62b3ae80b5486182faa7e20133aa2e~mv2.png"
   },
   {
    "venue": "Abbott Square",
@@ -8121,7 +8141,7 @@
    "url": "https://reservations.elvaquerowinery.com/events/6b0a401365e2e1b7aae6d99c",
    "price": "$10",
    "info": "Rockabilly",
-   "image": "https://static.wixstatic.com/media/cc50de_7dc69ed3ba2a436d857bf526a2c2e25b~mv2.png"
+   "image": "https://static.wixstatic.com/media/cc50de_36023a80331240b59197482064fdc812~mv2.png"
   },
   {
    "venue": "Catalyst Main Room",
@@ -8990,7 +9010,7 @@
    "time": "19:00",
    "url": "https://catalystclub.com/event/the-sons-of-champlin/the-catalyst-atrium/santa-cruz-california/",
    "price": "$52.38",
-   "info": "Doors: 6 pm Show: 7 pm · Ages 16 and up",
+   "info": "Legendary Bay Area Rock, Soul, Funk & Jazz-Infused Grooves · Doors: 6 pm Show: 7 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2021/05/Catalyst-Default-Event-Image.png"
   },
   {
