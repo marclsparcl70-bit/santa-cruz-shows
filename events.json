@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T20:31-08:00",
+ "updated": "2026-12-02T04:18-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 22
+   "count": 27
   },
   {
    "venue": "Moe's Alley",
@@ -14,17 +14,17 @@
   {
    "venue": "Rio Theatre",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 97
+   "count": 96
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "venue": "Cat Alley Street",
@@ -34,12 +34,12 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 59
+   "count": 63
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "venue": "Abbott Square",
@@ -64,12 +64,12 @@
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "venue": "UCSC Recital Hall",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "venue": "Quarry Amphitheater",
@@ -94,12 +94,12 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "venue": "Cork & Fork",
@@ -6904,12 +6904,22 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1785091203857-2ZK54H2IDPTYGWG0UBC8/IMG_1120.jpg"
   },
   {
+   "venue": "Woodhouse",
+   "title": "Grateful Dads",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "Born on California’s Central Coast, the Grateful Dads of Santa Cruz are a five-piece, multigenerational band dedicated to celebrating…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1796151440541-OBEHENTW48NV0PP5JONN/Grateful.jpg?format=750w"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "MUSIC OF THE WORLD With DROR SINAI AND FRIENDS",
    "date": "2026-12-05",
    "time": "19:30",
    "url": "https://www.thecrepeplace.com/shows-list/music-of-the-wold-with-dror",
-   "price": null,
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1762723892688-1WAT435ZJZ6UPJPDEG4T/dror.jpg"
   },
@@ -7089,7 +7099,7 @@
    "date": "2026-12-06",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/sunday-march-16-6-9pm-in-the-garden-grateful-sundays-with-the-hartle-gold-band-10-at-the-door-bcmcw-smpmp-pjf4m-ez6xm-nchcm-nneap",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1744153287513-NK2AL6S1V4GKHQ12JFXI/thumbnail_Image.jpg"
   },
@@ -7395,13 +7405,13 @@
   },
   {
    "venue": "Woodhouse",
-   "title": "Winter Apocolypse",
+   "title": "Winter Apocalypse",
    "date": "2026-12-11",
    "time": "18:00",
    "url": "https://www.eventbrite.com/e/winter-apocalypse-fashion-show-tickets-2003631151711?aff=oddtdtcreator",
    "price": null,
    "info": "Overview Enter a warm, strange world after the apocalypse. An immersive night of fashion, art, music & female creativity at Woodhouse.…",
-   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1793938934478-VJEVEKFNDFO2ZCYE40Q8/Screenshot+2026-10-19+at+1.52.16%E2%80%AFPM.png?format=750w"
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1796178315651-5BXHVHGMFKR8F4WAPXR2/Winter+Apocalypse+Fashion+Show.png?format=750w"
   },
   {
    "venue": "Abbott Square",
@@ -7512,6 +7522,16 @@
    "price": null,
    "info": null,
    "image": null
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "Tokyo Hot Tub!",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "♨️ TOKYO HOT TUB | HOLIDAY DOUBLE DIP ♨️ Santa Cruz, it's time to turn up the heat! Tokyo Hot Tub returns to Woodhouse for a special…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1796152967819-A2NPXZJEUVGQ77SLVL55/Screen+Shot+2026-12-01+at+11.21.03+AM.png?format=750w"
   },
   {
    "venue": "Shanty Shack Brewing",
@@ -7659,7 +7679,7 @@
    "date": "2026-12-13",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/grateful-sunday-with-matt-hartle-and-the-hartle-gold-band-6-to-9pm-on-the-garden-stage-10-at-the-door",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1753381202956-KYQZNX18LY0VXQ541HEU/thumbnail_Image.jpg"
   },
@@ -7681,7 +7701,7 @@
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/06/43/94_Listings.jpg?v=6"
+   "image": "https://i.ticketweb.com/i/00/13/06/43/94_Listings.jpg?v=7"
   },
   {
    "venue": "Rio Theatre",
@@ -8001,7 +8021,7 @@
    "url": "https://www.prekindle.com/event/59718-lotus-lab-winter-solstice-felton",
    "price": "$20",
    "info": null,
-   "image": "http://www.prekindle.com/images/prekindle-logo.png"
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948916385475"
   },
   {
    "venue": "Shanty Shack Brewing",
@@ -8149,7 +8169,7 @@
    "date": "2026-12-20",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/e9jf25je6nywl5hkyax2befwarhrzl",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1750961827298-O6CCNCUL1A6R165270T7/thumbnail_Image.jpg"
   },
@@ -8239,7 +8259,7 @@
    "date": "2026-12-27",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/wk9x6a4lp5em6sf6ybbmhgsrfx4ez3",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1750956058933-0WQWBOWAAAPPTY4WDXGY/thumbnail_Image.jpg"
   },
@@ -8381,7 +8401,7 @@
    "url": "https://www.prekindle.com/event/52489-wolf-jett-and-boot-juice-felton",
    "price": "$27",
    "info": "with Boot Juice",
-   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948986238680"
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948917785061"
   },
   {
    "venue": "Felton Music Hall",
@@ -8419,7 +8439,7 @@
    "date": "2027-01-03",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/grateful-sunday-with-matt-hartle-and-the-hartle-gold-band-6-to-9pm-in-the-garden-10-at-the-door-3",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745725585371-4OYPGIK7MDQFFH89DBU2/thumbnail_Image.jpg"
   },
@@ -8524,12 +8544,22 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1794607942627-GYCOQ3YF7KJC6FBRJSHO/https___cdn.evbuc.com_images_1190944867_305622612882_1_original.jpg"
   },
   {
+   "venue": "Catalyst Main Room",
+   "title": "United We Dance: The Ultimate Rave Experience",
+   "date": "2027-01-09",
+   "time": "21:00",
+   "url": "https://catalystclub.com/event/united-we-dance-the-ultimate-rave-experience-3/the-catalyst/santa-cruz-california/",
+   "price": "$26.56 to $40.55",
+   "info": "Doors: 8 pm Show: 9 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/11/united-we-dance-the-ultimate-rave-experience.jpeg"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "Grateful",
    "date": "2027-01-10",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/grateful-sunday-with-matt-hartle-and-the-hartle-gold-band-6-to-9pm-in-the-garden-10-at-the-door-2",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745607730905-8ZXY292QTOOWFQILLKM6/thumbnail_Image.jpg"
   },
@@ -8694,6 +8724,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949014557611"
   },
   {
+   "venue": "Felton Music Hall",
+   "title": "Gimme Gimme Disco",
+   "date": "2027-01-15",
+   "time": null,
+   "url": "https://www.prekindle.com/event/13112-gimme-gimme-disco-felton",
+   "price": "$17",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948924742010"
+  },
+  {
    "venue": "Shanty Shack Brewing",
    "title": "Rosebud",
    "date": "2027-01-16",
@@ -8789,7 +8829,7 @@
    "date": "2027-01-17",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/grateful-sunday-with-matt-hartle-and-the-hartle-gold-band-6-to-9pm-in-the-garden-10-at-the-door-1",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745604362017-6I0E4QMV6T3E21ZUHZNR/thumbnail_Image.jpg"
   },
@@ -9069,7 +9109,7 @@
    "date": "2027-01-24",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/grateful-sunday-with-matt-hartle-and-the-hartle-gold-band-6-to-9pm-in-the-garden-10-at-the-door",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745600052491-IN7B94EEVMAQ0CQ0KQS0/thumbnail_Image.jpg"
   },
@@ -9270,7 +9310,7 @@
    "time": null,
    "url": "https://www.prekindle.com/event/64966-the-arcadian-wild-make-it-out-alive-tour-felton",
    "price": "$20",
-   "info": null,
+   "info": "with Common Man",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948991741297"
   },
   {
@@ -9314,6 +9354,16 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/Gadan-JPG-crop.jpg"
   },
   {
+   "venue": "Catalyst Main Room",
+   "title": "Jayski and the Dawn featuring Jay Lane and Dave Ellis",
+   "date": "2027-01-30",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/jayski-and-the-dawn-featuring-jay-lane-and-dave-ellis/the-catalyst/santa-cruz-california/",
+   "price": null,
+   "info": "A funk spin on the Grateful Dead and Bob Weir songbooks · Doors: 7 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/jayski-and-the-dawn-featuring-jay-lane-and-dave-ellis.jpeg"
+  },
+  {
    "venue": "Moe's Alley",
    "title": "Moe's Alley Presents: Keller Williams",
    "date": "2027-01-30",
@@ -9339,7 +9389,7 @@
    "date": "2027-01-31",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/pya74htdydmpjcg6r39nrgll9dycej",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1750962180563-SKSP4SP3TCF93KUGBCL3/thumbnail_Image.jpg"
   },
@@ -9351,7 +9401,7 @@
    "url": "https://catalystclub.com/event/the-sons-of-champlin/the-catalyst-atrium/santa-cruz-california/",
    "price": "$52.38",
    "info": "Legendary Bay Area Rock, Soul, Funk & Jazz-Infused Grooves · Doors: 6 pm Show: 7 pm · Ages 16 and up",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/11/the-sons-of-champlin.jpeg"
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-sons-of-champlin.jpeg"
   },
   {
    "venue": "Ugly Mug",
@@ -9499,7 +9549,7 @@
    "date": "2027-02-07",
    "time": "18:00",
    "url": "https://www.thecrepeplace.com/shows-list/3psamk86a3dc368nafxpc57ceypg2r",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1750962418971-NXL3FOZ54CS5BH2C7MLT/thumbnail_Image.jpg"
   },
@@ -9594,6 +9644,16 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/08/nella-cropped.jpg"
   },
   {
+   "venue": "Kuumbwa Jazz",
+   "title": "Water Tower",
+   "date": "2027-02-12",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/water-tower-3/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/04/water-tower-JPG.jpg"
+  },
+  {
    "venue": "Moe's Alley",
    "title": "Moe's Alley Presents: Eddie 9V",
    "date": "2027-02-12",
@@ -9644,6 +9704,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791914123379-UNJUN50PJ8SX8YN0VPSN/LN+by+Cristian+Bravo+1.jpeg"
   },
   {
+   "venue": "Felton Music Hall",
+   "title": "MaMuse",
+   "date": "2027-02-13",
+   "time": null,
+   "url": "https://www.prekindle.com/event/46677-mamuse-felton",
+   "price": "$35",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948924718234"
+  },
+  {
    "venue": "Kuumbwa Jazz",
    "title": "Hamilton de Holanda Trio",
    "date": "2027-02-15",
@@ -9682,6 +9752,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/09/CHEF-cropped.jpg"
+  },
+  {
+   "venue": "Felton Music Hall",
+   "title": "Mike Gordon",
+   "date": "2027-02-16",
+   "time": null,
+   "url": "https://www.prekindle.com/event/82243-mike-gordon-felton",
+   "price": "$65",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948916380241"
   },
   {
    "venue": "The Crepe Place",
@@ -9812,6 +9892,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/08/linda-may-han-oh-cropped.jpg"
+  },
+  {
+   "venue": "Catalyst Atrium",
+   "title": "Andrea Bejar",
+   "date": "2027-02-23",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/andrea-bejar/the-catalyst-atrium/santa-cruz-california/",
+   "price": null,
+   "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/11/andrea-bejar.jpeg"
   },
   {
    "venue": "Felton Music Hall",
@@ -10064,6 +10154,16 @@
    "image": "https://events.ucsc.edu/wp-content/uploads/2026/01/ucsc-wind-ensemble-performing-now-v0-0qcuq77s204c1-e1770757738276.webp"
   },
   {
+   "venue": "Catalyst Atrium",
+   "title": "Particle Kid",
+   "date": "2027-03-05",
+   "time": "21:00",
+   "url": "https://catalystclub.com/event/particle-kid/the-catalyst-atrium/santa-cruz-california/",
+   "price": null,
+   "info": "Doors: 8 pm Show: 9 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/11/particle-kid.jpeg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Sam Burchfield",
    "date": "2027-03-05",
@@ -10184,6 +10284,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948918935837"
   },
   {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Chamber Singers",
+   "date": "2027-03-13",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/ucsc-chamber-singers-3/",
+   "price": "Free – $12",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/singers-mics-GettyImages-183305123.jpg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Moontricks",
    "date": "2027-03-13",
@@ -10284,6 +10394,16 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/09/Dee-Dee-Bridgewater-cropped.jpg"
   },
   {
+   "venue": "Rio Theatre",
+   "title": "Snail Mail",
+   "date": "2027-03-24",
+   "time": "20:00",
+   "url": "https://www.riotheatre.com/events-2/2027/3/24/snailmail",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1796154308937-U93BY5PUDCYAJ4J0T2PU/01KT70ABQ3J2V47A0QMHQ4QBET-large.jpg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Dan and Peggy Reeder",
    "date": "2027-03-24",
@@ -10305,6 +10425,16 @@
   },
   {
    "venue": "The Crepe Place",
+   "title": "(((folkYEAH))) Presents: LILY SEABIRD, JAMES EICHMAN",
+   "date": "2027-03-25",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/folkyeah-presents-lily-seabird-james-the-crepe-place-tickets/15084923?pl=thecrepeplace",
+   "price": "$18",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796185452437-Z0QDZ7LL42FEOZDEYRYE/WebOwen-Benfield_Lily-Seabird_Rolling-Stone_051425_0006.webp"
+  },
+  {
+   "venue": "The Crepe Place",
    "title": "(((folkYEAH))) Presents: OSCAR LINDSEY",
    "date": "2027-03-26",
    "time": "19:00",
@@ -10322,6 +10452,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/08/cropped.jpg"
+  },
+  {
+   "venue": "Felton Music Hall",
+   "title": "Jeffrey Lewis & The Voltage",
+   "date": "2027-03-26",
+   "time": null,
+   "url": "https://www.prekindle.com/event/71999-jeffrey-lewis-and-the-voltage-felton",
+   "price": "$18",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948924751525"
   },
   {
    "venue": "The Crepe Place",
@@ -10382,6 +10522,16 @@
    "price": "$17",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948981202993"
+  },
+  {
+   "venue": "Catalyst Main Room",
+   "title": "Tribal Seeds",
+   "date": "2027-04-01",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/tribal-seeds-2/the-catalyst/santa-cruz-california/",
+   "price": "$44.73",
+   "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/tribal-seeds.jpeg"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -10817,6 +10967,16 @@
    "venue": "Shanty Shack Brewing",
    "title": "Rosebud",
    "date": "2027-10-16",
+   "time": "14:00",
+   "url": "https://www.shantyshackbrewing.com/events",
+   "price": null,
+   "info": "Our monthly Grateful Dead night! Local favorite Rosebud also plays Bob Dylan, Neil Young, The Band, Van Morrison and more.",
+   "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ca1d317941f44dd7b270126fb908218a~mv2.jpg\"]"
+  },
+  {
+   "venue": "Shanty Shack Brewing",
+   "title": "Rosebud",
+   "date": "2027-11-20",
    "time": "14:00",
    "url": "https://www.shantyshackbrewing.com/events",
    "price": null,
