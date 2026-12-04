@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-03T08:21-08:00",
+ "updated": "2026-12-04T13:51-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "venue": "Moe's Alley",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "venue": "Rio Theatre",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 94
+   "count": 99
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 73
+   "count": 74
   },
   {
    "venue": "Cat Alley Street",
@@ -34,17 +34,17 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 66
+   "count": 67
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "venue": "Discretion Brewing",
@@ -64,12 +64,12 @@
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "venue": "UCSC Recital Hall",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "venue": "Quarry Amphitheater",
@@ -99,12 +99,12 @@
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "venue": "Lumos Candlelight",
@@ -6764,24 +6764,24 @@
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/bald-boujee-pitbull-themed-y2k-night.jpeg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Dragon Smoke w/ Andre Cruz & Chris Lujan",
-   "date": "2026-12-04",
-   "time": "21:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/12/95/44/64_Listings.jpg?v=9"
-  },
-  {
    "venue": "Felton Music Hall",
    "title": "The Heeters",
    "date": "2026-12-04",
    "time": null,
    "url": "https://www.prekindle.com/event/67636-the-heeters-felton",
-   "price": "$15",
+   "price": "$20",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949022844533"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Buffalo Blues Trio, Free Brunch Show On The Garden Stage",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "url": "https://www.thecrepeplace.com/shows-list/buffalo-blues-trio-free-brunch-show-on-the-garden-stage-11am-to-1pm",
+   "price": "FREE",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1779328754020-XIGGI6V64C7EPPZN65S2/IMG_6045.JPG"
   },
   {
    "venue": "Abbott Square",
@@ -6925,7 +6925,7 @@
   },
   {
    "venue": "UCSC Recital Hall",
-   "title": "UCSC Chamber Singers",
+   "title": "UCSC Chamber Singers—madrigals, motets, anthems, and a world premiere",
    "date": "2026-12-05",
    "time": "19:30",
    "url": "https://events.ucsc.edu/event/ucsc-chamber-singers-fall-2026/",
@@ -6941,7 +6941,7 @@
    "url": "https://catalystclub.com/event/the-expendables-3/the-catalyst/santa-cruz-california/",
    "price": "$43.26",
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-expendables-1.jpeg"
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-expendables.jpeg"
   },
   {
    "venue": "The Sand Bar",
@@ -6962,16 +6962,6 @@
    "price": "$26.56",
    "info": "Doors: 8:30 pm Show: 9 pm · Ages 18 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/10/dance-4-u-slayyyter-charli-xcx-themed-hyperpop-night.jpeg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Hell's Belles - World Famous All-Female AC/DC Tribute Band w/ murdershow",
-   "date": "2026-12-05",
-   "time": "21:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/12/98/57/94_Listings.jpg?v=3"
   },
   {
    "venue": "Discretion Brewing",
@@ -6995,12 +6985,22 @@
   },
   {
    "venue": "Abbott Square",
+   "title": "The Nutcracker \"mini\" Recital",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "url": "https://abbottsquaremarket.com/events/the-nutcracker-mini",
+   "price": null,
+   "info": "This is an “express” version of the Nutcracker performed by the Santa Cruz International Academy of Dance",
+   "image": "https://static1.squarespace.com/static/63fea813188ad81e69c290b6/640d57544b6daa617dc08c86/6b1206eacca26276a66cf86d/1796348159834/"
+  },
+  {
+   "venue": "Abbott Square",
    "title": "Holiday Crafternoon",
    "date": "2026-12-06",
    "time": "13:00",
    "url": "https://abbottsquaremarket.com/events/holiday-crafternoon",
    "price": null,
-   "info": null,
+   "info": "A free crafting event brought to you by downtown Santa Cruz and Abbott Square Market. We are providing wooden ornaments and wooden…",
    "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1793323816252-130MB52J76A2FWT71ST9/Crafternoon.png"
   },
   {
@@ -7184,16 +7184,6 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/07/isaiah-j-thompson-cropped.jpg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "(((folkYEAH!))) Presents - Buck Meek w/ Kisser",
-   "date": "2026-12-08",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/12/89/53/34_Listings.jpg?v=9"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "Strange Relationship: Mike Owens Funk Band",
    "date": "2026-12-08",
@@ -7232,16 +7222,6 @@
    "price": null,
    "info": null,
    "image": null
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: The James Hunter Six \"Off The Fence Tour\" w/ Oscar LaDell",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/03/51/24_Listings.jpg?v=3"
   },
   {
    "venue": "The Crepe Place",
@@ -7302,16 +7282,6 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/07/SHO-salsa-navidad.jpg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: The Slackers w/ The Hot Takes",
-   "date": "2026-12-10",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/00/12/44_Listings.jpg?v=6"
   },
   {
    "venue": "The Crepe Place",
@@ -7454,16 +7424,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1785211297293-JEO8FRJULYS94Z2CL5OZ/Jeff_Heyman_A1005535-1_5678.jpeg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: The Alex Lucero Band",
-   "date": "2026-12-11",
-   "time": "20:30",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:30 PM",
-   "image": "https://i.ticketweb.com/i/00/13/12/55/94_Listings.jpg?v=2"
-  },
-  {
    "venue": "Catalyst Main Room",
    "title": "Ski Mask the Slump God",
    "date": "2026-12-11",
@@ -7587,7 +7547,7 @@
    "venue": "The Crepe Place",
    "title": "NO BRAINER PRODUCTIONS PRESENTS: JAM and the BUTTERED BISCUITS, KELLEN COFFIS",
    "date": "2026-12-12",
-   "time": "20:00",
+   "time": "19:30",
    "url": "https://www.ticketweb.com/event/no-brainer-productions-presents-jam-the-crepe-place-tickets/15060153?pl=thecrepeplace",
    "price": "$15",
    "info": null,
@@ -7602,16 +7562,6 @@
    "price": "$34.12 to $51.85",
    "info": "The Grouch & Eligh with Brother Ali and Lyrics Born | A Holiday Celebration of Underground Hip-Hop · Doors: 8 pm Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/09/how-the-grouch-stole-christmas-tour.jpeg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: ORGŌNE w/ Flat Sun Society",
-   "date": "2026-12-12",
-   "time": "21:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/11/36/54_Listings.jpg?v=5"
   },
   {
    "venue": "Felton Music Hall",
@@ -7694,16 +7644,6 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/12.13.26-photo.jpg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Long Beach Dub Allstars w/ Man Like Devin",
-   "date": "2026-12-13",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/06/43/94_Listings.jpg?v=7"
-  },
-  {
    "venue": "Rio Theatre",
    "title": "An evening with Garrison Keilor, Heather Masse & Richard Dworsky",
    "date": "2026-12-13",
@@ -7784,14 +7724,14 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1788727067031-R5USCJ3K28X2U8BDUAPH/Shirley%27s+Gig+%28+square+image+%29.jpeg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "El Vez y Los Centuries Christmas Show",
+   "venue": "Ugly Mug",
+   "title": "Lucy Clearwater, Lennon VanderDoes & Lucas Lawson",
    "date": "2026-12-15",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/12/78/84_Listings.jpg?v=6"
+   "time": "19:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2026/12/15/lucy-clearwater-lennon-vanderdoes",
+   "price": "$20",
+   "info": "Lucy Clearwater and Lennon VanderDoes stop in Soquel on their short west coast tour to share songs and stories with local Lucas Lawson.",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1796405349795-U34GKN396H0A7UH73V1V/IMG_1243.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -7842,16 +7782,6 @@
    "price": null,
    "info": null,
    "image": null
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Western Wednesday #97: Swell City Opry x The Stregs",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/66/30/43_Listings.jpg?v=3"
   },
   {
    "venue": "Discretion Brewing",
@@ -8034,16 +7964,6 @@
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/starcrawler-with-sluttony.jpeg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Event Santa Cruz Presents: Bloodsugar, Charity Kiss & Brendon B",
-   "date": "2026-12-18",
-   "time": "20:30",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:30 PM",
-   "image": "https://i.ticketweb.com/i/00/13/14/59/04_Listings.jpg?v=5"
-  },
-  {
    "venue": "Felton Music Hall",
    "title": "Lotus Lab Winter Solstice",
    "date": "2026-12-18",
@@ -8122,16 +8042,6 @@
    "price": null,
    "info": "Grab Your Boots! Beginner Lessons, Country Music & Dancing All Night · Show: 7 pm",
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/Saturday-November-21-5.png"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: jackrabbit (featuring Dermot Mulroney)",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/10/18/34_Listings.jpg?v=3"
   },
   {
    "venue": "The Crepe Place",
@@ -8344,16 +8254,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1750956058933-0WQWBOWAAAPPTY4WDXGY/thumbnail_Image.jpg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Man or Astro-Man?",
-   "date": "2026-12-27",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/65/52/73_Listings.jpg?v=4"
-  },
-  {
    "venue": "Ugly Mug",
    "title": "Open Mic",
    "date": "2026-12-28",
@@ -8424,16 +8324,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1794247229061-9WF83DR4RIW227WJF4ZP/IMG_8534.JPG"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "(((folkYEAH!))) Presents - The Lemon Twigs w/ Tchotchke",
-   "date": "2026-12-30",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/09/12/74_Listings.jpg?v=10"
-  },
-  {
    "venue": "Felton Music Hall",
    "title": "Felton Comedy Night",
    "date": "2026-12-30",
@@ -8474,16 +8364,6 @@
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/new-years-eve-party-1.jpeg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley's NYE Bash with Wooster!",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/03/10/44_Listings.jpg?v=6"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "New Year's Eve With The It's Good To Be Here Dj Crew",
    "date": "2026-12-31",
@@ -8522,6 +8402,16 @@
    "price": null,
    "info": "Multi instrumentalist playing piano, guitar, bass and vocals, often looping and layering a couple of these at a time for an R&B…",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_7876809492a44d15b6086b8487978a67~mv2.jpg\"]"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Rivets & Rust",
+   "date": "2027-01-02",
+   "time": "17:00",
+   "url": "https://www.thecrepeplace.com/shows-list/rivets-rust-saturday-november-28-from-5-to-7pm-free-on-the-garden-stage",
+   "price": "FREE",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791216928405-R9VRJ9EFZX7XFMB6TCRY/image1.png"
   },
   {
    "venue": "The Crepe Place",
@@ -8575,6 +8465,16 @@
   },
   {
    "venue": "The Crepe Place",
+   "title": "Strange Relationship: Funky Music",
+   "date": "2027-01-05",
+   "time": "20:00",
+   "url": "https://www.thecrepeplace.com/shows-list/matt-hartle-mike-owens-funk-band-tuesday-september-1-28pm-10",
+   "price": "$10",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796335785588-8ZCT8GB9HKLQZI4R6XII/images.jpg"
+  },
+  {
+   "venue": "The Crepe Place",
    "title": "Maxwell Apra",
    "date": "2027-01-06",
    "time": "17:30",
@@ -8582,6 +8482,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1795538043946-1HGHTMNA6VK38LFVCR3W/Resized_P1027800.webp"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "JUG BAND JAM Hosted By THE TROLLEY DROPS JUG BAND",
+   "date": "2027-01-07",
+   "time": "17:30",
+   "url": "https://www.thecrepeplace.com/shows-list/jug-band-jam-hosted-by-the-trolley-drops-jug-band-thursday-november-5-from-530-to-730pm-free-show-on-the-garden-stage",
+   "price": "FREE",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796336549976-UCBB2U72NXE92TZFWSSX/Trolley-Drops-2-840x840.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -8602,16 +8512,6 @@
    "price": "$45",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1796062569174-BQT3LPT86FWOKMSNKDUI/brodsky+2.png"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: The Westones + Floratura",
-   "date": "2027-01-08",
-   "time": "21:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/05/15/64_Listings.jpg?v=2"
   },
   {
    "venue": "Felton Music Hall",
@@ -8672,16 +8572,6 @@
    "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745607730905-8ZXY292QTOOWFQILLKM6/thumbnail_Image.jpg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Ana Popovic",
-   "date": "2027-01-10",
-   "time": "19:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 6:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/02/37/44_Listings.jpg?v=3"
   },
   {
    "venue": "Ugly Mug",
@@ -8764,16 +8654,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791841832219-YF8N31CCARXR5RKW6BCN/Casanostr+World+Music+Rectangle.jpg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "(((folkYEAH!))) Presents: Sister Nancy & The Steady Rock Band w/ Reggae Angels",
-   "date": "2027-01-14",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/09/84/34_Listings.jpg?v=5"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "Dan Kocher Album Release Show, 5:30 To 7:30, Free Show In The Garden",
    "date": "2027-01-15",
@@ -8812,16 +8692,6 @@
    "price": "$21.26 to $26.56",
    "info": "Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/2000s-rave.jpeg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "No-Brainer Productions presents: Chum - A Tribute To Phish",
-   "date": "2027-01-15",
-   "time": "21:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/65/16/13_Listings.jpg?v=6"
   },
   {
    "venue": "Felton Music Hall",
@@ -8904,16 +8774,6 @@
    "image": null
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: The Untouchables w/ Monkey",
-   "date": "2027-01-16",
-   "time": "21:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/15/27/54_Listings.jpg?v=4"
-  },
-  {
    "venue": "Felton Music Hall",
    "title": "KR3TURE",
    "date": "2027-01-16",
@@ -8922,16 +8782,6 @@
    "price": "$23",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948981141981"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents a Double Bill with Anthony Arya & Anthony Cullins",
-   "date": "2027-01-17",
-   "time": "16:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 3:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/15/95/34_Listings.jpg?v=3"
   },
   {
    "venue": "The Crepe Place",
@@ -9054,16 +8904,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1781200893999-CHENHNQDK5NCEPWQXJJA/Static_Social-Instagram_1080x1080_JesseCook_2027_Regional_RioTheatre_0121_28129.jpg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Teenage Bottlerocket w/ Brendan Kelly",
-   "date": "2027-01-21",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/15/27/24_Listings.jpg?v=2"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "Nels Andrews, Kimya Diggs, Scott Elliot Ferreter",
    "date": "2027-01-21",
@@ -9132,16 +8972,6 @@
    "price": "$15",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1760534842910-IGVXGIRCV8PIT72INJV4/0040943603_10.jpg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Trestles",
-   "date": "2027-01-22",
-   "time": "21:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/11/56/94_Listings.jpg?v=4"
   },
   {
    "venue": "Felton Music Hall",
@@ -9324,6 +9154,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948953840968"
   },
   {
+   "venue": "Rio Theatre",
+   "title": "An Evening with Bonnie Garmus",
+   "date": "2027-01-27",
+   "time": "18:00",
+   "url": "https://www.riotheatre.com/events-2/2027/1/27/bonniegarmus",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1796417322741-7VSKT6H0O279LUAYNHFM/BONNIE_GARMUS_small_rio.jpg"
+  },
+  {
    "venue": "Catalyst Atrium",
    "title": "Youth Fountain with Relate",
    "date": "2027-01-27",
@@ -9332,16 +9172,6 @@
    "price": "$28.72",
    "info": "With Special Guest Relate | An Explosive Night of Emo, Pop-Punk & Melodic Hardcore · Show: 8 pm · All Ages",
    "image": "https://catalystclub.com/wp-content/uploads/2026/09/youth-fountain.jpeg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Angela Autumn w/ Abbie McAllister",
-   "date": "2027-01-27",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/06/80/14_Listings.jpg?v=8"
   },
   {
    "venue": "The Crepe Place",
@@ -9374,13 +9204,23 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2025/05/ChrisCain_web.jpg"
   },
   {
+   "venue": "The Crepe Place",
+   "title": "Audio37, Beso Negro",
+   "date": "2027-01-28",
+   "time": "20:00",
+   "url": "https://www.thecrepeplace.com/shows-list/audio37-beso-negro-thursday-january-28-8pm-10",
+   "price": "$10",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796332270025-CZCY31I2JIU0AHACDBKE/0041474037_10.jpg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Tony Jupiter",
    "date": "2027-01-28",
    "time": null,
    "url": "https://www.prekindle.com/event/31747-tony-jupiter-felton",
    "price": "$16",
-   "info": null,
+   "info": "with Chicano Moss",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948929418453"
   },
   {
@@ -9392,16 +9232,6 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1778517934443-GFVDDVQRX6G3QN5KQWUO/3608.jpg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: North Mississippi Allstars",
-   "date": "2027-01-29",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/10/71/84_Listings.jpg?v=4"
   },
   {
    "venue": "The Crepe Place",
@@ -9465,23 +9295,13 @@
   },
   {
    "venue": "Catalyst Main Room",
-   "title": "Jayski and the Dawn",
+   "title": "Jayski and the Dawn featuring Jay Lane and Dave Ellis",
    "date": "2027-01-30",
    "time": "20:00",
-   "url": "https://catalystclub.com/event/jayski-and-the-dawn/the-catalyst/santa-cruz-california/",
-   "price": null,
+   "url": "https://catalystclub.com/event/jayski-and-the-dawn-featuring-jay-lane-and-dave-ellis/the-catalyst/santa-cruz-california/",
+   "price": "$40.55",
    "info": "A funk spin on the Grateful Dead and Bob Weir songbooks · Doors: 7 pm Show: 8 pm · Ages 16 and up",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/12/jayski-and-the-dawn.jpeg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Keller Williams",
-   "date": "2027-01-30",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/06/74/34_Listings.jpg?v=5"
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/jayski-and-the-dawn-featuring-jay-lane-and-dave-ellis.jpeg"
   },
   {
    "venue": "Felton Music Hall",
@@ -9511,7 +9331,7 @@
    "url": "https://catalystclub.com/event/the-sons-of-champlin/the-catalyst-atrium/santa-cruz-california/",
    "price": "$52.38",
    "info": "Legendary Bay Area Rock, Soul, Funk & Jazz-Infused Grooves · Doors: 6 pm Show: 7 pm · Ages 16 and up",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-sons-of-champlin-1.jpeg"
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-sons-of-champlin.jpeg"
   },
   {
    "venue": "Ugly Mug",
@@ -9532,6 +9352,26 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/09/the-cookers-cropped.jpg"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "JAZZ THE DOG, FREE SHOW IN THE GARDEN, 5:30 to",
+   "date": "2027-02-02",
+   "time": "17:30",
+   "url": "https://www.thecrepeplace.com/shows-list/jazz-the-dog-free-show-in-the-garden-530-to-730pm-1",
+   "price": "FREE",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1749487741923-LT84FDPC44YDPPQDZPUX/jazz%2Bthe%2Bdog.png"
+  },
+  {
+   "venue": "Catalyst Main Room",
+   "title": "LOTUS with Michael Wilbur (of Moon Hooch)",
+   "date": "2027-02-02",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/lotus-with-michael-wilbur-of-moon-hooch/the-catalyst/santa-cruz-california/",
+   "price": "$40.02",
+   "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/lotus-with-michael-wilbur-of-moon-hooch.jpeg"
   },
   {
    "venue": "The Crepe Place",
@@ -9622,6 +9462,16 @@
    "price": "$18",
    "info": "with Abigail Rose",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948976241626"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Leroy & Friends Featuring Luna",
+   "date": "2027-02-06",
+   "time": "17:00",
+   "url": "https://www.thecrepeplace.com/shows-list/leroy",
+   "price": "FREE",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791432775455-CLXAI3WCB4PRU9OERUSX/159C4484-99B3-4281-93B4-56E7DCF33E16.png"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -9774,16 +9624,6 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/04/water-tower-JPG.jpg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Eddie 9V",
-   "date": "2027-02-12",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/07/27/64_Listings.jpg?v=6"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "Slingshot Improv Trio",
    "date": "2027-02-12",
@@ -9829,7 +9669,7 @@
    "date": "2027-02-13",
    "time": null,
    "url": "https://www.prekindle.com/event/46677-mamuse-felton",
-   "price": "$35",
+   "price": "$32",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948924718234"
   },
@@ -9879,7 +9719,7 @@
    "date": "2027-02-16",
    "time": null,
    "url": "https://www.prekindle.com/event/82243-mike-gordon-felton",
-   "price": "$65",
+   "price": "$58",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948916380241"
   },
@@ -9932,16 +9772,6 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/08/matthew-whitaker-cropped.jpg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "(((folkYEAH!))) Presents - Jess Williamson w/ Andrew Sa",
-   "date": "2027-02-19",
-   "time": "19:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/07/41/74_Listings.jpg?v=6"
   },
   {
    "venue": "The Crepe Place",
@@ -10029,7 +9859,7 @@
    "date": "2027-02-23",
    "time": "20:00",
    "url": "https://catalystclub.com/event/andrea-bejar/the-catalyst-atrium/santa-cruz-california/",
-   "price": "$25.72",
+   "price": "$28.72",
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/andrea-bejar.jpeg"
   },
@@ -10077,7 +9907,7 @@
    "venue": "UCSC Recital Hall",
    "title": "“One Night Only” Music Faculty Guitar Concert with William Coulter and Christopher Mallett",
    "date": "2027-02-26",
-   "time": "19:00",
+   "time": "19:30",
    "url": "https://events.ucsc.edu/event/ono-guitar-2026-27/",
    "price": null,
    "info": null,
@@ -10289,7 +10119,7 @@
    "date": "2027-03-05",
    "time": "21:00",
    "url": "https://catalystclub.com/event/particle-kid/the-catalyst-atrium/santa-cruz-california/",
-   "price": null,
+   "price": "$34.12",
    "info": "Doors: 8 pm Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/particle-kid.jpeg"
   },
@@ -10372,6 +10202,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/10/Ambrose-Akinmusire-cropped.jpg"
+  },
+  {
+   "venue": "Felton Music Hall",
+   "title": "H.R. of Bad Brains",
+   "date": "2027-03-09",
+   "time": null,
+   "url": "https://www.prekindle.com/event/53186-hr-of-bad-brains-felton",
+   "price": "$15",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948916294622"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -10659,7 +10499,7 @@
    "date": "2027-04-01",
    "time": "20:00",
    "url": "https://catalystclub.com/event/tribal-seeds-2/the-catalyst/santa-cruz-california/",
-   "price": "$44.73",
+   "price": "$51.85",
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/tribal-seeds.jpeg"
   },
@@ -10704,16 +10544,6 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/Magos-Herrera-cropped.jpeg"
   },
   {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Drakulas",
-   "date": "2027-04-08",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/65/67/53_Listings.jpg?v=3"
-  },
-  {
    "venue": "Rio Theatre",
    "title": "ABBA Gold Tour with ABRA Cadabra",
    "date": "2027-04-11",
@@ -10722,16 +10552,6 @@
    "price": null,
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1793820395262-5ZSL5IPVIZSEV0RQX19I/ABBA+GOLD_1080+x+1620_SANTA+CRUZ.jpeg"
-  },
-  {
-   "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Son Rompe Pera",
-   "date": "2027-04-11",
-   "time": "20:00",
-   "url": "https://moesalley.com/calendar",
-   "price": null,
-   "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/15/27/94_Listings.jpg?v=4"
   },
   {
    "venue": "Felton Music Hall",
@@ -10769,7 +10589,7 @@
    "date": "2027-04-16",
    "time": null,
    "url": "https://www.prekindle.com/event/44671-the-california-honeydrops-down-home-tour-2027-felton",
-   "price": "$40",
+   "price": "$36",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948915348509"
   },
@@ -10789,7 +10609,7 @@
    "date": "2027-04-17",
    "time": null,
    "url": "https://www.prekindle.com/event/45841-the-california-honeydrops-down-home-tour-2027-felton",
-   "price": "$40",
+   "price": "$36",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948915348179"
   },
@@ -10852,6 +10672,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/Ekep-Nkwelle-cropped.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "Julian “J3PO” Pollack Trio",
+   "date": "2027-04-29",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/julian-j3po-pollack-trio/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/J3PO-5-cropped.jpeg"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -10952,6 +10782,16 @@
    "price": "$22",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949007431354"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "Chris Potter Trio feat. Matt Brewer & Kendrick Scott",
+   "date": "2027-05-11",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/chris-potter-trio-feat-matt-brewer-kendrick-scott/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/Chris-Potter-cropped.jpg"
   },
   {
    "venue": "Catalyst Main Room",
