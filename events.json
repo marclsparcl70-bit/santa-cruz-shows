@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-05T13:45-08:00",
+ "updated": "2026-12-06T13:39-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "venue": "Rio Theatre",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 100
+   "count": 97
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 73
+   "count": 72
   },
   {
    "venue": "Cat Alley Street",
@@ -34,22 +34,22 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 66
+   "count": 65
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 18
+   "count": 15
   },
   {
    "venue": "Discretion Brewing",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "venue": "Mission West",
@@ -59,17 +59,17 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "venue": "UCSC Recital Hall",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "venue": "Quarry Amphitheater",
@@ -94,17 +94,17 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 20
+   "count": 17
   },
   {
    "venue": "Lumos Candlelight",
@@ -6975,16 +6975,6 @@
   },
   {
    "venue": "Abbott Square",
-   "title": "The Nutcracker \"mini\" Recital",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "url": "https://abbottsquaremarket.com/events/the-nutcracker-mini",
-   "price": null,
-   "info": "This is an “express” version of the Nutcracker performed by the Santa Cruz International Academy of Dance",
-   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1796446129483-OYVZ182KF8H62TYM2OWU/nutcrack.jpg"
-  },
-  {
-   "venue": "Abbott Square",
    "title": "Holiday Crafternoon",
    "date": "2026-12-06",
    "time": "13:00",
@@ -7384,16 +7374,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1762798284542-UISCJQN5P2ZGY23JEOSI/IMG_2266.jpg"
   },
   {
-   "venue": "Cork & Fork",
-   "title": "Rivets & Rust",
-   "date": "2026-12-11",
-   "time": "18:00",
-   "url": "https://www.corkandforkcapitola.com/event-details-registration/rivets-rust",
-   "price": null,
-   "info": null,
-   "image": null
-  },
-  {
    "venue": "El Vaquero Winery",
    "title": "To Be or Not To Be - A Murder Mystery Musical",
    "date": "2026-12-11",
@@ -7682,16 +7662,6 @@
    "price": null,
    "info": null,
    "image": null
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "Ripatti Rose Band",
-   "date": "2026-12-13",
-   "time": "16:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6affbdc565e2e1b7aae6d8fc",
-   "price": "$10",
-   "info": "Rock ",
-   "image": "https://static.wixstatic.com/media/cc50de_8927b0a45cec474c94460a505d6d8bd3~mv2.jpg"
   },
   {
    "venue": "Abbott Square",
@@ -8271,7 +8241,7 @@
    "url": "https://reservations.elvaquerowinery.com/events/6af502970634c35167ad22e8",
    "price": "$10",
    "info": "Party ",
-   "image": "https://static.wixstatic.com/media/cc50de_0a1c440eb822414fb16ee6ed96e3091b~mv2.png"
+   "image": "https://static.wixstatic.com/media/cc50de_6c33532c7a9e4a9cbe72fc1bc8282cb2~mv2.png"
   },
   {
    "venue": "Abbott Square",
@@ -8431,7 +8401,7 @@
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/65/52/73_Listings.jpg?v=6"
+   "image": "https://i.ticketweb.com/i/00/13/65/52/73_Listings.jpg?v=7"
   },
   {
    "venue": "Ugly Mug",
@@ -10541,7 +10511,7 @@
    "url": "https://catalystclub.com/event/the-lemonheads-the-love-chant-tour/the-catalyst-atrium/santa-cruz-california/",
    "price": "$45.95",
    "info": "The Love Chant Tour | '90s Alternative Rock Classics, Timeless Hits & New Music · Doors: 7:30 pm Show: 8:30 pm · All Ages",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-lemonheads-the-love-chant-tour-1.jpeg"
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-lemonheads-the-love-chant-tour.jpeg"
   },
   {
    "venue": "The Crepe Place",
