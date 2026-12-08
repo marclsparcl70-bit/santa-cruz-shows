@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T13:39-08:00",
+ "updated": "2026-12-07T19:23-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "venue": "Moe's Alley",
@@ -19,12 +19,12 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 97
+   "count": 96
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 72
+   "count": 77
   },
   {
    "venue": "Cat Alley Street",
@@ -34,22 +34,22 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 65
+   "count": 64
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 15
+   "count": 12
   },
   {
    "venue": "Discretion Brewing",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "venue": "Mission West",
@@ -59,17 +59,17 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 10
+   "count": 14
   },
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "venue": "UCSC Recital Hall",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "venue": "Quarry Amphitheater",
@@ -99,17 +99,17 @@
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 17
+   "count": 21
   },
   {
    "venue": "Lumos Candlelight",
    "ok": true,
-   "count": 0
+   "count": 1
   }
  ],
  "events": [
@@ -7374,6 +7374,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1762798284542-UISCJQN5P2ZGY23JEOSI/IMG_2266.jpg"
   },
   {
+   "venue": "Cork & Fork",
+   "title": "Absent Minds",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/absent-minds-2026-12-11-18-00",
+   "price": null,
+   "info": null,
+   "image": null
+  },
+  {
    "venue": "El Vaquero Winery",
    "title": "To Be or Not To Be - A Murder Mystery Musical",
    "date": "2026-12-11",
@@ -7621,7 +7631,7 @@
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/11/36/54_Listings.jpg?v=5"
+   "image": "https://i.ticketweb.com/i/00/13/11/36/54_Listings.jpg?v=6"
   },
   {
    "venue": "Felton Music Hall",
@@ -7662,6 +7672,16 @@
    "price": null,
    "info": null,
    "image": null
+  },
+  {
+   "venue": "El Vaquero Winery",
+   "title": "Ripatti Rose Band",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6affbdc565e2e1b7aae6d8fc",
+   "price": "$10",
+   "info": "Rock ",
+   "image": "https://static.wixstatic.com/media/cc50de_8927b0a45cec474c94460a505d6d8bd3~mv2.jpg"
   },
   {
    "venue": "Abbott Square",
@@ -7905,10 +7925,10 @@
   },
   {
    "venue": "Cork & Fork",
-   "title": "Johnny G and Friends",
+   "title": "Nomad",
    "date": "2026-12-17",
    "time": "18:00",
-   "url": "https://www.corkandforkcapitola.com/event-details-registration/johnny-g-and-friends-2026-12-17-18-00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/nomad-12",
    "price": null,
    "info": null,
    "image": null
@@ -8664,6 +8684,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1795538043946-1HGHTMNA6VK38LFVCR3W/Resized_P1027800.webp"
   },
   {
+   "venue": "Cork & Fork",
+   "title": "Open Mic",
+   "date": "2027-01-06",
+   "time": "18:00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/open-mic-2027-01-06-18-00",
+   "price": null,
+   "info": null,
+   "image": null
+  },
+  {
    "venue": "The Crepe Place",
    "title": "JUG BAND JAM Hosted By THE TROLLEY DROPS JUG BAND",
    "date": "2027-01-07",
@@ -8672,6 +8702,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796336549976-UCBB2U72NXE92TZFWSSX/Trolley-Drops-2-840x840.jpg"
+  },
+  {
+   "venue": "Cork & Fork",
+   "title": "Absent Minds",
+   "date": "2027-01-08",
+   "time": "18:00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/absent-minds-2027-01-08-18-00",
+   "price": null,
+   "info": null,
+   "image": null
   },
   {
    "venue": "El Vaquero Winery",
@@ -8702,6 +8742,16 @@
    "price": "$45",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1796062569174-BQT3LPT86FWOKMSNKDUI/brodsky+2.png"
+  },
+  {
+   "venue": "Catalyst Atrium",
+   "title": "Kit Major, The Anti Groupies, Perch & Enemy of my Enemy",
+   "date": "2027-01-08",
+   "time": "19:30",
+   "url": "https://catalystclub.com/event/kit-major-the-anti-groupies-perch-enemy-of-my-enemy/the-catalyst-atrium/santa-cruz-california/",
+   "price": "$21.26",
+   "info": "Doors: 6:30 pm Show: 7:30 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/kit-major-the-anti-groupies-perch-enemy-of-my-enemy.jpeg"
   },
   {
    "venue": "Moe's Alley",
@@ -8844,6 +8894,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1778298398504-OK881P7SJMHIZ4HY282L/CJB+square+copy.jpg"
   },
   {
+   "venue": "Cork & Fork",
+   "title": "Open Mic",
+   "date": "2027-01-13",
+   "time": "18:00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/open-mic-2027-01-13-18-00",
+   "price": null,
+   "info": null,
+   "image": null
+  },
+  {
    "venue": "The Crepe Place",
    "title": "The Litch Brothers",
    "date": "2027-01-13",
@@ -8902,6 +8962,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796059266043-QQ3CI65QOX19LFU6B6UK/Dan+Kocher+-+I+love+you+so+much+I+hope+you+die+first.jpg"
+  },
+  {
+   "venue": "Cork & Fork",
+   "title": "Big Bad Wolf",
+   "date": "2027-01-15",
+   "time": "18:00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/big-bad-wolf-2027-01-15-18-00",
+   "price": null,
+   "info": null,
+   "image": null
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -8974,6 +9044,16 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ca1d317941f44dd7b270126fb908218a~mv2.jpg\"]"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "Ripatti Rose Band",
+   "date": "2027-01-16",
+   "time": "17:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b1385c40540c4bf48e6d9bf",
+   "price": "$10",
+   "info": "Rock",
+   "image": "https://static.wixstatic.com/media/cc50de_8d60561265ec4d719251a7d634866733~mv2.png"
+  },
+  {
    "venue": "Catalyst Main Room",
    "title": "Surf City Line Dance",
    "date": "2027-01-16",
@@ -9010,8 +9090,8 @@
    "time": "19:30",
    "url": "https://catalystclub.com/event/comedy-night-starring-chad-opitz-with-tyrik-woods/the-catalyst-atrium/santa-cruz-california/",
    "price": "$28.72 to $40.55",
-   "info": "Standout Comedians from the San Francisco Comedy Competition, Live at The Catalyst! · Show: 7:30 pm · Ages 18 and up",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/11/Comedy-Night-•-Mint-•-Editable-Layers.png"
+   "info": "Show: 7:30 pm · Ages 18 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/11/comedy-night-starring-chad-opitz-with-tyrik-woods.jpeg"
   },
   {
    "venue": "Santa Cruz Symphony",
@@ -9284,6 +9364,16 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_82ef5b3993a64e759711da2a12401e04~mv2.jpeg\"]"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "Poor House Bistro",
+   "date": "2027-01-23",
+   "time": "17:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b1385f06aefb6aa2ae6da0b",
+   "price": "$10",
+   "info": "Motown",
+   "image": "https://static.wixstatic.com/media/cc50de_92c7add9f9eb4ed5b10e686c5cdda9b5~mv2.png"
+  },
+  {
    "venue": "Kuumbwa Jazz",
    "title": "Vijay Iyer + Wadada Leo Smith: Defiant Life",
    "date": "2027-01-23",
@@ -9332,6 +9422,16 @@
    "price": null,
    "info": "Lavender Fields is a vibrant reggae artist, singer-songwriter, and music producer based in Jamaica. Raised in a musical household, she…",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_3abf6ae4f59848c089b3f83b837fc432~mv2.png\"]"
+  },
+  {
+   "venue": "El Vaquero Winery",
+   "title": "Swell City",
+   "date": "2027-01-24",
+   "time": "16:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b138c0365e2e1b7aae6d9f8",
+   "price": "$10",
+   "info": null,
+   "image": "https://static.wixstatic.com/media/cc50de_176361982a694011b3e986607da0f608~mv2.png"
   },
   {
    "venue": "The Crepe Place",
@@ -9418,7 +9518,7 @@
    "title": "Martin Luther King Jr. Convocation",
    "date": "2027-01-26",
    "time": "18:00",
-   "url": "https://events.ucsc.edu/event/martin-luther-king-jr-convocation/",
+   "url": "https://events.ucsc.edu/event/mlkconvocation2027/",
    "price": "Free",
    "info": null,
    "image": null
@@ -9542,6 +9642,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1778517934443-GFVDDVQRX6G3QN5KQWUO/3608.jpg"
+  },
+  {
+   "venue": "El Vaquero Winery",
+   "title": "Pet Roxx",
+   "date": "2027-01-29",
+   "time": "18:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b13862165e2e1b7aae6d9ef",
+   "price": "$10",
+   "info": "Rock",
+   "image": "https://static.wixstatic.com/media/cc50de_c0bee66cf2ee47e5b0c274a7abeb7054~mv2.jpg"
   },
   {
    "venue": "Moe's Alley",
@@ -10694,6 +10804,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948955140872"
   },
   {
+   "venue": "Lumos Candlelight",
+   "title": "A Fleetwood Mac Candlelit Experience",
+   "date": "2027-03-19",
+   "time": "18:00",
+   "url": "https://www.fatsoma.com/e/t2peypx2/a-fleetwood-mac-candlelit-experience-in-santa-cruz-ca-friday-march-19th",
+   "price": "$25+",
+   "info": "Veterans Memorial Building, Santa Cruz",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzUvMC8yMS8xOS84MjYvUmFja011bHRpcGFydDIwMjYxMjA1LTY1LTh1NDY0OC5qcGciXV0"
+  },
+  {
    "venue": "Shanty Shack Brewing",
    "title": "Rosebud",
    "date": "2027-03-20",
@@ -11094,6 +11214,26 @@
    "image": null
   },
   {
+   "venue": "Kuumbwa Jazz",
+   "title": "Emmet Cohen Trio – 7:00 PM",
+   "date": "2027-05-03",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/emmet-cohen-trio-7-pm/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/Emmet-Cohen.croppedjpg.jpg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "Emmet Cohen Trio – 9:00 PM",
+   "date": "2027-05-03",
+   "time": "21:00",
+   "url": "https://www.kuumbwajazz.org/calendar/emmet-cohen-trio-9-pm/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/Emmet-Cohen.croppedjpg.jpg"
+  },
+  {
    "venue": "Rio Theatre",
    "title": "GST x The Rio Theatre Presents: Silversun Pickups Tenterhooks Tour",
    "date": "2027-05-06",
@@ -11215,6 +11355,16 @@
   },
   {
    "venue": "Kuumbwa Jazz",
+   "title": "Omar Sosa JOY Trio feat. Yosvany Terry & Julian Miltenberger",
+   "date": "2027-05-24",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/omar-sosa-joy-trio-feat-yosvany-terry-julian-miltenberger/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/omar-sosa-trio-cropped.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
    "title": "Allison Miller’s Boom Tic Boom",
    "date": "2027-05-27",
    "time": "19:00",
@@ -11264,6 +11414,16 @@
    "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
   },
   {
+   "venue": "Kuumbwa Jazz",
+   "title": "Hot Club of San Francisco with Stella Heath",
+   "date": "2027-06-07",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/hot-club-of-san-francisco-with-stella-heath/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/hot-club-sf-cropped.jpeg"
+  },
+  {
    "venue": "Santa Cruz Symphony",
    "title": "Celebrating John Williams",
    "date": "2027-06-12",
@@ -11292,6 +11452,26 @@
    "price": "$18",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948944506941"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "Clone Row feat. Ches Smith, Mary Halvorson, Liberty Ellman & Nick Dunston",
+   "date": "2027-06-24",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/clone-row-feat-ches-smith-mary-halvorson-liberty-ellman-nick-dunston-2/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/clone-row-cropped.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "Clone Row feat. Ches Smith, Mary Halvorson, Liberty Ellman & Nick Dunston",
+   "date": "2027-07-01",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/clone-row-feat-ches-smith-mary-halvorson-liberty-ellman-nick-dunston/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/clone-row-cropped.jpeg"
   },
   {
    "venue": "Shanty Shack Brewing",
