@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-07T19:23-08:00",
+ "updated": "2026-12-08T16:34-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 25
+   "count": 29
   },
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "venue": "Rio Theatre",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 96
+   "count": 94
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 77
+   "count": 80
   },
   {
    "venue": "Cat Alley Street",
@@ -34,12 +34,12 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 64
+   "count": 65
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "venue": "Abbott Square",
@@ -58,8 +58,8 @@
   },
   {
    "venue": "El Vaquero Winery",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP Error 502: Bad Gateway"
   },
   {
    "venue": "Shanty Shack",
@@ -94,7 +94,7 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "venue": "The Sand Bar",
@@ -7199,7 +7199,7 @@
    "date": "2026-12-08",
    "time": null,
    "url": "https://www.prekindle.com/event/62732-the-frights-felton",
-   "price": "$20",
+   "price": "$22",
    "info": "with eSex",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948967966165"
   },
@@ -7222,6 +7222,16 @@
    "price": null,
    "info": null,
    "image": null
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "Fun With Fonts!",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "📣 The host of FUN WITH FONTS sent a Text Blast: I’m so excited to see you at ~6:30pm tomorrow for Fun With Fonts! We have an…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1796773831524-SW1Q6WXCSPG6EQ2H29M8/Ciennar.jpg?format=750w"
   },
   {
    "venue": "Moe's Alley",
@@ -7384,16 +7394,6 @@
    "image": null
   },
   {
-   "venue": "El Vaquero Winery",
-   "title": "To Be or Not To Be - A Murder Mystery Musical",
-   "date": "2026-12-11",
-   "time": "18:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6af66c04c8960e65e6ad22ea",
-   "price": "$25",
-   "info": "Live Musical · Food: S and B (Sandwiches and Burgers) ",
-   "image": "https://static.wixstatic.com/media/cc50de_7d5ac347fd584d96a1a43a874dd921d4~mv2.png"
-  },
-  {
    "venue": "Shanty Shack Brewing",
    "title": "C Street",
    "date": "2026-12-11",
@@ -7471,7 +7471,7 @@
    "url": "https://thesandbarcapitola.com/event/octane-6/",
    "price": null,
    "info": null,
-   "image": "https://thesandbarcapitola.com/wp-content/uploads/2024/05/octane.jpeg"
+   "image": "https://thesandbarcapitola.com/wp-content/uploads/2026/12/IMG_3187.png"
   },
   {
    "venue": "Catalyst Main Room",
@@ -7512,16 +7512,6 @@
    "price": null,
    "info": "Live Music 3-5pm",
    "image": null
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "To Be or Not To Be - A Murder Mystery Musical",
-   "date": "2026-12-12",
-   "time": "17:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6af66c6d06c5d47238ad22f1",
-   "price": "$25",
-   "info": "Live Musical  · Food: S and B ( Sandwiches and Burgers) ",
-   "image": "https://static.wixstatic.com/media/cc50de_c4b5d9b89e394f08b57de913a5c0d5d0~mv2.png"
   },
   {
    "venue": "Cork & Fork",
@@ -7672,16 +7662,6 @@
    "price": null,
    "info": null,
    "image": null
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "Ripatti Rose Band",
-   "date": "2026-12-13",
-   "time": "16:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6affbdc565e2e1b7aae6d8fc",
-   "price": "$10",
-   "info": "Rock ",
-   "image": "https://static.wixstatic.com/media/cc50de_8927b0a45cec474c94460a505d6d8bd3~mv2.jpg"
   },
   {
    "venue": "Abbott Square",
@@ -8124,16 +8104,6 @@
    "image": null
   },
   {
-   "venue": "El Vaquero Winery",
-   "title": "Jeffrey Halford and the Healers",
-   "date": "2026-12-19",
-   "time": "17:30",
-   "url": "https://reservations.elvaquerowinery.com/events/6af5027806c5d47238ad22ec",
-   "price": "$10",
-   "info": "Originals · Food: Mattia Pizza",
-   "image": "https://static.wixstatic.com/media/cc50de_7b62b3ae80b5486182faa7e20133aa2e~mv2.png"
-  },
-  {
    "venue": "Cork & Fork",
    "title": "Leroy & Friends",
    "date": "2026-12-19",
@@ -8252,16 +8222,6 @@
    "price": null,
    "info": null,
    "image": null
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "Big Bad Wolf",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6af502970634c35167ad22e8",
-   "price": "$10",
-   "info": "Party ",
-   "image": "https://static.wixstatic.com/media/cc50de_6c33532c7a9e4a9cbe72fc1bc8282cb2~mv2.png"
   },
   {
    "venue": "Abbott Square",
@@ -8384,16 +8344,6 @@
    "image": null
   },
   {
-   "venue": "El Vaquero Winery",
-   "title": "Joint Chiefs Early New Years Party!",
-   "date": "2026-12-27",
-   "time": "16:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6af502c106c5d47238ad22ed",
-   "price": "$10",
-   "info": "Funk, Fun!",
-   "image": "https://static.wixstatic.com/media/cc50de_274ee9d39868483f9b6f3f044b4997c3~mv2.png"
-  },
-  {
    "venue": "Abbott Square",
    "title": "Salsa by The Sea Afterparty",
    "date": "2026-12-27",
@@ -8514,16 +8464,6 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948981082027"
   },
   {
-   "venue": "El Vaquero Winery",
-   "title": "New Years Eve Party with El Brick",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6b0a401365e2e1b7aae6d99c",
-   "price": "$10",
-   "info": "Rockabilly",
-   "image": "https://static.wixstatic.com/media/cc50de_36023a80331240b59197482064fdc812~mv2.png"
-  },
-  {
    "venue": "Cork & Fork",
    "title": "Shawn & Matt - New Year's Eve!",
    "date": "2026-12-31",
@@ -8592,16 +8532,6 @@
    "price": null,
    "info": "Multi instrumentalist playing piano, guitar, bass and vocals, often looping and layering a couple of these at a time for an R&B…",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_7876809492a44d15b6086b8487978a67~mv2.jpg\"]"
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "SPUN",
-   "date": "2027-01-02",
-   "time": "17:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6b13854c6aefb6aa2ae6da09",
-   "price": "$10",
-   "info": "Party Rock · Food: TBS",
-   "image": "https://static.wixstatic.com/media/cc50de_074fb8c184b04986b8bb9d916211a216~mv2.png"
   },
   {
    "venue": "The Crepe Place",
@@ -8714,16 +8644,6 @@
    "image": null
   },
   {
-   "venue": "El Vaquero Winery",
-   "title": "James Durbin Revival Birthday Bash with Special Guests",
-   "date": "2027-01-08",
-   "time": "18:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6b13857365e2e1b7aae6d9ed",
-   "price": "$10",
-   "info": "Originals, Americana",
-   "image": "https://static.wixstatic.com/media/cc50de_addd468ac491470abc9bdb704a1fb99a~mv2.png"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "(((folkYEAH))) Presents: THE LOVED ONES",
    "date": "2027-01-08",
@@ -8772,16 +8692,6 @@
    "price": "$15",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948960889862"
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "Swagtones",
-   "date": "2027-01-09",
-   "time": "17:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6b13858f0540c4bf48e6d9bd",
-   "price": "$10",
-   "info": "Funk, Rock",
-   "image": "https://static.wixstatic.com/media/cc50de_633116474e2543c4a055ac144ff78765~mv2.png"
   },
   {
    "venue": "The Crepe Place",
@@ -9015,7 +8925,7 @@
   },
   {
    "venue": "Felton Music Hall",
-   "title": "Arturo Vaca",
+   "title": "Arturo Vaca - Early Show",
    "date": "2027-01-15",
    "time": null,
    "url": "https://www.prekindle.com/event/27318-arturo-vaca-felton",
@@ -9025,7 +8935,7 @@
   },
   {
    "venue": "Felton Music Hall",
-   "title": "Gimme Gimme Disco",
+   "title": "Gimme Gimme Disco - Late Show",
    "date": "2027-01-15",
    "time": null,
    "url": "https://www.prekindle.com/event/13112-gimme-gimme-disco-felton",
@@ -9042,16 +8952,6 @@
    "price": null,
    "info": "Our monthly Grateful Dead night! Local favorite Rosebud also plays Bob Dylan, Neil Young, The Band, Van Morrison and more.",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ca1d317941f44dd7b270126fb908218a~mv2.jpg\"]"
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "Ripatti Rose Band",
-   "date": "2027-01-16",
-   "time": "17:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6b1385c40540c4bf48e6d9bf",
-   "price": "$10",
-   "info": "Rock",
-   "image": "https://static.wixstatic.com/media/cc50de_8d60561265ec4d719251a7d634866733~mv2.png"
   },
   {
    "venue": "Catalyst Main Room",
@@ -9082,16 +8982,6 @@
    "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1795553881318-C0UM31Z40LPNM85YPISE/dan-p-the-bricks11.webp"
-  },
-  {
-   "venue": "Catalyst Atrium",
-   "title": "COMEDY NIGHT Starring Chad Opitz with Tyrik Woods",
-   "date": "2027-01-16",
-   "time": "19:30",
-   "url": "https://catalystclub.com/event/comedy-night-starring-chad-opitz-with-tyrik-woods/the-catalyst-atrium/santa-cruz-california/",
-   "price": "$28.72 to $40.55",
-   "info": "Show: 7:30 pm · Ages 18 and up",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/11/comedy-night-starring-chad-opitz-with-tyrik-woods.jpeg"
   },
   {
    "venue": "Santa Cruz Symphony",
@@ -9142,16 +9032,6 @@
    "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745604362017-6I0E4QMV6T3E21ZUHZNR/thumbnail_Image.jpg"
-  },
-  {
-   "venue": "Felton Music Hall",
-   "title": "Taper's Choice",
-   "date": "2027-01-17",
-   "time": null,
-   "url": "https://www.prekindle.com/event/93536-tapers-choice-felton",
-   "price": "$20",
-   "info": null,
-   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948981159428"
   },
   {
    "venue": "Ugly Mug",
@@ -9364,16 +9244,6 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_82ef5b3993a64e759711da2a12401e04~mv2.jpeg\"]"
   },
   {
-   "venue": "El Vaquero Winery",
-   "title": "Poor House Bistro",
-   "date": "2027-01-23",
-   "time": "17:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6b1385f06aefb6aa2ae6da0b",
-   "price": "$10",
-   "info": "Motown",
-   "image": "https://static.wixstatic.com/media/cc50de_92c7add9f9eb4ed5b10e686c5cdda9b5~mv2.png"
-  },
-  {
    "venue": "Kuumbwa Jazz",
    "title": "Vijay Iyer + Wadada Leo Smith: Defiant Life",
    "date": "2027-01-23",
@@ -9422,16 +9292,6 @@
    "price": null,
    "info": "Lavender Fields is a vibrant reggae artist, singer-songwriter, and music producer based in Jamaica. Raised in a musical household, she…",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_3abf6ae4f59848c089b3f83b837fc432~mv2.png\"]"
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "Swell City",
-   "date": "2027-01-24",
-   "time": "16:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6b138c0365e2e1b7aae6d9f8",
-   "price": "$10",
-   "info": null,
-   "image": "https://static.wixstatic.com/media/cc50de_176361982a694011b3e986607da0f608~mv2.png"
   },
   {
    "venue": "The Crepe Place",
@@ -9642,16 +9502,6 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1778517934443-GFVDDVQRX6G3QN5KQWUO/3608.jpg"
-  },
-  {
-   "venue": "El Vaquero Winery",
-   "title": "Pet Roxx",
-   "date": "2027-01-29",
-   "time": "18:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6b13862165e2e1b7aae6d9ef",
-   "price": "$10",
-   "info": "Rock",
-   "image": "https://static.wixstatic.com/media/cc50de_c0bee66cf2ee47e5b0c274a7abeb7054~mv2.jpg"
   },
   {
    "venue": "Moe's Alley",
@@ -10184,6 +10034,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1796242820603-PM3M0PUR69WRS4FA5YHM/WITW_1x1.jpg"
   },
   {
+   "venue": "Kuumbwa Jazz",
+   "title": "Questions That Matter: Learning in the Age of AI",
+   "date": "2027-02-17",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/questions-that-matter-learning-in-the-age-of-ai/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/Screnshot-Banner.jpg"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "(((folkYEAH))) and THE CREPE PLACE PRESENT: THE SUN RA ARKESTRA",
    "date": "2027-02-18",
@@ -10192,6 +10052,16 @@
    "price": null,
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1795722113392-G0I8WT6S1D8ET78ZC2E4/BCN-20250721-SUNRAARKESTRA-02-scaled.webp"
+  },
+  {
+   "venue": "Catalyst Atrium",
+   "title": "GATTA MORTA",
+   "date": "2027-02-18",
+   "time": "21:00",
+   "url": "https://catalystclub.com/event/gatta-morta/the-catalyst-atrium/santa-cruz-california/",
+   "price": null,
+   "info": "Doors: 8:30 pm Show: 9 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/gatta-morta.jpeg"
   },
   {
    "venue": "Rio Theatre",
@@ -10282,6 +10152,26 @@
    "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1793899859399-IR9QWPEU0OJ03PI7CGVR/Mariee%2BRed%2B-%2BNicolas%2BStokes.webp"
+  },
+  {
+   "venue": "Catalyst Main Room",
+   "title": "Rewind: 2000s Rave",
+   "date": "2027-02-20",
+   "time": "21:00",
+   "url": "https://catalystclub.com/event/rewind-2000s-rave/the-catalyst/santa-cruz-california/",
+   "price": "$26.56 to $40.55",
+   "info": "Doors: 8:30 pm Show: 9 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/rewind-2000s-rave.jpeg"
+  },
+  {
+   "venue": "Felton Music Hall",
+   "title": "The Expendables",
+   "date": "2027-02-20",
+   "time": null,
+   "url": "https://www.prekindle.com/event/12436-the-expendables-felton",
+   "price": "$35",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948907641436"
   },
   {
    "venue": "Felton Music Hall",
@@ -10584,6 +10474,16 @@
    "image": "https://events.ucsc.edu/wp-content/uploads/2026/01/ucsc-wind-ensemble-performing-now-v0-0qcuq77s204c1-e1770757738276.webp"
   },
   {
+   "venue": "Catalyst Main Room",
+   "title": "Melvin Seals & JGB with special guest Kanika Moore",
+   "date": "2027-03-05",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/melvin-seals-jgb-with-special-guest-kanika-moore/the-catalyst/santa-cruz-california/",
+   "price": null,
+   "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/melvin-seals-jgb-with-special-guest-kanika-moore.jpeg"
+  },
+  {
    "venue": "Catalyst Atrium",
    "title": "Particle Kid",
    "date": "2027-03-05",
@@ -10734,6 +10634,16 @@
    "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/singers-mics-GettyImages-183305123.jpg"
   },
   {
+   "venue": "Rio Theatre",
+   "title": "The Charities",
+   "date": "2027-03-13",
+   "time": "20:00",
+   "url": "https://www.riotheatre.com/events-2/2027/3/13/charities",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1796760167111-TOVWVHKXMPIF7AL5HNSZ/Charities+Jo+Anna+Edmison1+PR+shot+Medium.jpeg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Moontricks",
    "date": "2027-03-13",
@@ -10842,6 +10752,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/09/Dee-Dee-Bridgewater-cropped.jpg"
+  },
+  {
+   "venue": "Catalyst Atrium",
+   "title": "THE CASUALTIES: Eye for an Eye Tour",
+   "date": "2027-03-24",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/the-casualties-eye-for-an-eye-tour/the-catalyst-atrium/santa-cruz-california/",
+   "price": null,
+   "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-casualties-eye-for-an-eye-tour-1.jpeg"
   },
   {
    "venue": "Rio Theatre",
@@ -11034,6 +10954,26 @@
    "image": "https://i.ticketweb.com/i/00/13/65/67/53_Listings.jpg?v=3"
   },
   {
+   "venue": "Moe's Alley",
+   "title": "(((folkYEAH!))) Presents: Robert Lester Folsom - Music and Dreams 50th Anniversary Tour w/ Alex Amen",
+   "date": "2027-04-10",
+   "time": "21:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 8:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/68/46/43_Listings.jpg?v=5"
+  },
+  {
+   "venue": "Felton Music Hall",
+   "title": "SPRINTS",
+   "date": "2027-04-10",
+   "time": null,
+   "url": "https://www.prekindle.com/event/94279-sprints-felton",
+   "price": "$0",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948907639472"
+  },
+  {
    "venue": "Rio Theatre",
    "title": "ABBA Gold Tour with ABRA Cadabra",
    "date": "2027-04-11",
@@ -11072,6 +11012,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/Sona-Jobarteh-cropped.jpg"
+  },
+  {
+   "venue": "Catalyst Main Room",
+   "title": "Passion Pit – Spring Tour 2027",
+   "date": "2027-04-12",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/passion-pit-spring-tour-2027/the-catalyst/santa-cruz-california/",
+   "price": null,
+   "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/passion-pit-spring-tour-2027.jpeg"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -11345,6 +11295,26 @@
   },
   {
    "venue": "Kuumbwa Jazz",
+   "title": "Béla Fleck, Edmar Castañeda, Antonio Sánchez Trio – 7:00 PM",
+   "date": "2027-05-20",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/bela-fleck-trio-700-pm/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/bela-fleck-trio-cropped.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "Béla Fleck, Edmar Castañeda, Antonio Sánchez Trio – 9:00 PM",
+   "date": "2027-05-20",
+   "time": "21:00",
+   "url": "https://www.kuumbwajazz.org/calendar/bela-fleck-trio-900-pm/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/bela-fleck-trio-cropped.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
    "title": "Trio Mandili",
    "date": "2027-05-21",
    "time": "19:00",
@@ -11415,6 +11385,16 @@
   },
   {
    "venue": "Kuumbwa Jazz",
+   "title": "Kahil El’Zabar & David Murray",
+   "date": "2027-06-03",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/kahil-elzabar-david-murray/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/Kahil-ElZabar-David-Murray-cropped.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
    "title": "Hot Club of San Francisco with Stella Heath",
    "date": "2027-06-07",
    "time": "19:00",
@@ -11455,20 +11435,20 @@
   },
   {
    "venue": "Kuumbwa Jazz",
-   "title": "Clone Row feat. Ches Smith, Mary Halvorson, Liberty Ellman & Nick Dunston",
-   "date": "2027-06-24",
+   "title": "Kris Davis Trio feat. Robert Hurst & Johnathan Blake",
+   "date": "2027-06-21",
    "time": "19:00",
-   "url": "https://www.kuumbwajazz.org/calendar/clone-row-feat-ches-smith-mary-halvorson-liberty-ellman-nick-dunston-2/",
+   "url": "https://www.kuumbwajazz.org/calendar/kris-davis-trio-feat-robert-hurst-johnathan-blake/",
    "price": null,
    "info": null,
-   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/clone-row-cropped.jpeg"
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/2C0EC983-7F88-4F8A-A866-E9D56FAC8E82_1_201_a.jpeg"
   },
   {
    "venue": "Kuumbwa Jazz",
    "title": "Clone Row feat. Ches Smith, Mary Halvorson, Liberty Ellman & Nick Dunston",
-   "date": "2027-07-01",
+   "date": "2027-06-24",
    "time": "19:00",
-   "url": "https://www.kuumbwajazz.org/calendar/clone-row-feat-ches-smith-mary-halvorson-liberty-ellman-nick-dunston/",
+   "url": "https://www.kuumbwajazz.org/calendar/clone-row-feat-ches-smith-mary-halvorson-liberty-ellman-nick-dunston-2/",
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/clone-row-cropped.jpeg"
