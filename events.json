@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T20:56-08:00",
+ "updated": "2026-12-10T22:59-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "venue": "Moe's Alley",
@@ -19,7 +19,7 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 97
+   "count": 96
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -34,12 +34,12 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 65
+   "count": 64
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "venue": "Abbott Square",
@@ -94,7 +94,7 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "venue": "The Sand Bar",
@@ -104,7 +104,7 @@
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "venue": "Lumos Candlelight",
@@ -7264,16 +7264,6 @@
    "image": null
   },
   {
-   "venue": "The Crepe Place",
-   "title": "Maxwell Apra",
-   "date": "2026-12-10",
-   "time": "17:30",
-   "url": "https://www.thecrepeplace.com/shows-list/maxwell-apra-thursday-december-10-from-530-to-730pm-free-show-on-the-garden-stage",
-   "price": "FREE",
-   "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791308597125-G1HAGGP5K7U7FVFVDI13/Resized_P1027800.jpeg"
-  },
-  {
    "venue": "Cork & Fork",
    "title": "Karin Phoenix Welcome Back Party",
    "date": "2026-12-10",
@@ -7339,7 +7329,7 @@
    "date": "2026-12-10",
    "time": null,
    "url": "https://www.prekindle.com/event/64234-larry-campbell-and-teresa-williams-felton",
-   "price": "$35",
+   "price": "$40",
    "info": "with Teresa Williams",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949030753461"
   },
@@ -8579,7 +8569,7 @@
    "date": "2026-12-31",
    "time": "19:30",
    "url": "https://catalystclub.com/event/new-years-eve-party/the-catalyst/santa-cruz-california/",
-   "price": "$85.71 to $609.36",
+   "price": "$85.86 to $609.51",
    "info": "Dance into 2027 with a live Bruno Mars tribute, the Isaah Picket Band and a midnight champagne toast. · Show: 7:30 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/new-years-eve-party-1.jpeg"
   },
@@ -8829,7 +8819,7 @@
    "date": "2027-01-08",
    "time": "19:30",
    "url": "https://catalystclub.com/event/kit-major-the-anti-groupies-perch-enemy-of-my-enemy/the-catalyst-atrium/santa-cruz-california/",
-   "price": "$21.26",
+   "price": "$21.41",
    "info": "Doors: 6:30 pm Show: 7:30 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/kit-major-the-anti-groupies-perch-enemy-of-my-enemy.jpeg"
   },
@@ -8894,6 +8884,26 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ad3a4d6baacd4b53999bcc1d63a7888a~mv2.png\"]"
   },
   {
+   "venue": "Catalyst Atrium",
+   "title": "Rage on Parade: Rage Against the Machine Experience w/ The Last Decade: Tribute to 90’s Alt Rock",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/rage-on-parade-rage-against-the-machine-experience-w-the-last-decade-tribute-to-90s-alt-rock/the-catalyst-atrium/santa-cruz-california/",
+   "price": "$28.87",
+   "info": "Doors: 7:30 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/rage-on-parade-rage-against-the-machine-experience-w-the-last-decade-tribute-to-90s-alt-rock.jpeg"
+  },
+  {
+   "venue": "Moe's Alley",
+   "title": "Afrobeats Nite Santa Cruz with La Familia SC, DJ Monk Earl & DJ XXIIIHRS",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 8:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/69/90/33_Listings.jpg?v=5"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "No Brainer Productions Presents: Mark Karan's Budz",
    "date": "2027-01-09",
@@ -8909,7 +8919,7 @@
    "date": "2027-01-09",
    "time": "21:00",
    "url": "https://catalystclub.com/event/united-we-dance-the-ultimate-rave-experience-3/the-catalyst/santa-cruz-california/",
-   "price": "$26.56 to $40.55",
+   "price": "$26.71 to $40.70",
    "info": "Doors: 8 pm Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/united-we-dance-the-ultimate-rave-experience.jpeg"
   },
@@ -9445,13 +9455,13 @@
   },
   {
    "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Trestles",
+   "title": "Moe's Alley Presents: Trestles w/ Cold Water Law Firm + The Ooo-Maus",
    "date": "2027-01-22",
    "time": "21:00",
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/11/56/94_Listings.jpg?v=4"
+   "image": "https://i.ticketweb.com/i/00/13/11/56/94_Listings.jpg?v=7"
   },
   {
    "venue": "Felton Music Hall",
@@ -9681,7 +9691,7 @@
    "url": "https://catalystclub.com/event/youth-fountain-with-relate/the-catalyst-atrium/santa-cruz-california/",
    "price": "$28.72",
    "info": "With Special Guest Relate | An Explosive Night of Emo, Pop-Punk & Melodic Hardcore · Show: 8 pm · All Ages",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/09/youth-fountain.jpeg"
+   "image": "https://catalystclub.com/wp-content/uploads/2026/09/Youth-Fountain-Atrium-1200-x-1350-px-2.png"
   },
   {
    "venue": "Moe's Alley",
@@ -9859,7 +9869,7 @@
    "date": "2027-01-30",
    "time": "20:00",
    "url": "https://catalystclub.com/event/jayski-and-the-dawn-featuring-jay-lane-and-dave-ellis/the-catalyst/santa-cruz-california/",
-   "price": "$40.55",
+   "price": "$40.70",
    "info": "A funk spin on the Grateful Dead and Bob Weir songbooks · Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/jayski-and-the-dawn-featuring-jay-lane-and-dave-ellis.jpeg"
   },
@@ -9899,7 +9909,7 @@
    "date": "2027-01-31",
    "time": "19:00",
    "url": "https://catalystclub.com/event/the-sons-of-champlin/the-catalyst-atrium/santa-cruz-california/",
-   "price": "$52.38",
+   "price": "$52.53",
    "info": "Legendary Bay Area Rock, Soul, Funk & Jazz-Infused Grooves · Doors: 6 pm Show: 7 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-sons-of-champlin.jpeg"
   },
@@ -9939,7 +9949,7 @@
    "date": "2027-02-02",
    "time": "20:00",
    "url": "https://catalystclub.com/event/lotus-with-michael-wilbur-of-moon-hooch/the-catalyst/santa-cruz-california/",
-   "price": "$40.02",
+   "price": "$40.17",
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/lotus-with-michael-wilbur-of-moon-hooch.jpeg"
   },
@@ -9982,6 +9992,16 @@
    "price": null,
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1792694799609-2EITZ9UMBYGFI3F44JKY/TITTL_1080+x+1620_SANTA+CRUZ.jpeg"
+  },
+  {
+   "venue": "Ugly Mug",
+   "title": "LOW LILY",
+   "date": "2027-02-04",
+   "time": "19:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2027/2/4/low-lily-trio",
+   "price": "$25",
+   "info": "Low Lily Trio",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1796954098638-W0DBQ1DVFGYJ6JE7I5IG/IMG_1266.jpg"
   },
   {
    "venue": "Moe's Alley",
@@ -10149,7 +10169,7 @@
    "date": "2027-02-09",
    "time": "20:00",
    "url": "https://catalystclub.com/event/vincen-garc%c3%ada/the-catalyst-atrium/santa-cruz-california/",
-   "price": "$34.12",
+   "price": "$34.27",
    "info": "High-Energy Funk, Jazz Fusion & Incredible Bass Grooves · Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/vincen-garcia.jpeg"
   },
@@ -10219,7 +10239,7 @@
    "date": "2027-02-11",
    "time": null,
    "url": "https://www.prekindle.com/event/17832-pity-party-girls-club-felton",
-   "price": "$22",
+   "price": "$20",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948906293783"
   },
@@ -10369,7 +10389,7 @@
    "date": "2027-02-18",
    "time": "21:00",
    "url": "https://catalystclub.com/event/gatta-morta/the-catalyst-atrium/santa-cruz-california/",
-   "price": "$36.38",
+   "price": null,
    "info": "Doors: 8:30 pm Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/gatta-morta.jpeg"
   },
@@ -10829,7 +10849,7 @@
    "date": "2027-03-05",
    "time": "21:00",
    "url": "https://catalystclub.com/event/particle-kid/the-catalyst-atrium/santa-cruz-california/",
-   "price": "$34.12",
+   "price": "$34.27",
    "info": "Doors: 8 pm Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/11/particle-kid.jpeg"
   },
@@ -11209,7 +11229,7 @@
    "date": "2027-03-27",
    "time": "21:00",
    "url": "https://catalystclub.com/event/delivery/the-catalyst-atrium/santa-cruz-california/",
-   "price": null,
+   "price": "$26.71",
    "info": "Doors: 8 pm Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/delivery.jpeg"
   },
@@ -11259,7 +11279,7 @@
    "date": "2027-04-01",
    "time": "20:00",
    "url": "https://catalystclub.com/event/tribal-seeds-2/the-catalyst/santa-cruz-california/",
-   "price": "$51.85",
+   "price": "$52",
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/tribal-seeds.jpeg"
   },
@@ -11329,7 +11349,7 @@
    "date": "2027-04-10",
    "time": null,
    "url": "https://www.prekindle.com/event/94279-sprints-felton",
-   "price": "$20",
+   "price": "$18",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948907639472"
   },
@@ -11379,7 +11399,7 @@
    "date": "2027-04-12",
    "time": "20:00",
    "url": "https://catalystclub.com/event/passion-pit-spring-tour-2027/the-catalyst/santa-cruz-california/",
-   "price": "$52",
+   "price": null,
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/passion-pit-spring-tour-2027.jpeg"
   },
@@ -11782,6 +11802,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/hot-club-sf-cropped.jpeg"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "(((folkYEAH))) Presents: HUMBIRD",
+   "date": "2027-06-11",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/folkyeahpresents-humbird-the-crepe-place-tickets/15105423?pl=thecrepeplace",
+   "price": "$20",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796921404037-A3H3EF3VTAVP6U7JHLXK/01KWJ3P42W8DQ5WS5X0N8GHHWJ-large.jpg"
   },
   {
    "venue": "Santa Cruz Symphony",
