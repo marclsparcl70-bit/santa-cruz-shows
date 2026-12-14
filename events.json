@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:32-08:00",
+ "updated": "2026-12-13T20:52-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -9,7 +9,7 @@
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "venue": "Rio Theatre",
@@ -19,12 +19,12 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 95
+   "count": 96
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 79
+   "count": 78
   },
   {
    "venue": "Cat Alley Street",
@@ -34,22 +34,22 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 62
+   "count": 61
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "venue": "Discretion Brewing",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "venue": "Mission West",
@@ -64,7 +64,7 @@
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 33
+   "count": 31
   },
   {
    "venue": "UCSC Recital Hall",
@@ -88,23 +88,23 @@
   },
   {
    "venue": "Henfling's Tavern",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 0
   },
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "venue": "Lumos Candlelight",
@@ -7594,16 +7594,6 @@
    "image": null
   },
   {
-   "venue": "El Vaquero Winery",
-   "title": "Ripatti Rose Band",
-   "date": "2026-12-13",
-   "time": "16:00",
-   "url": "https://reservations.elvaquerowinery.com/events/6affbdc565e2e1b7aae6d8fc",
-   "price": "$10",
-   "info": "Rock  · Food: Riot Bites",
-   "image": "https://static.wixstatic.com/media/cc50de_8927b0a45cec474c94460a505d6d8bd3~mv2.jpg"
-  },
-  {
    "venue": "Abbott Square",
    "title": "Salsa by The Sea Afterparty",
    "date": "2026-12-13",
@@ -7679,7 +7669,7 @@
    "date": "2026-12-13",
    "time": null,
    "url": "https://www.prekindle.com/event/38918-labiahead-felton",
-   "price": "$22",
+   "price": "$30",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949013363990"
   },
@@ -8132,6 +8122,16 @@
    "price": null,
    "info": "Americana Rock with Soul from the Heart of Santa Cruz",
    "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1794020789789-J7ISKKA3UISV9WRN2SX2/26.11.2+Cooper+Street+-+The+Band.jpg"
+  },
+  {
+   "venue": "Catalyst Main Room",
+   "title": "Rocks Valley X-mas 2026",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://catalystclub.com/event/rocks-valley-x-mas-2026/",
+   "price": null,
+   "info": "3UpFront, What's Good, Scot Free and The Delirious In the Atrium $10 at the door 16+ 7pm · Show: 7 pm",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-11.28.06-AM.png"
   },
   {
    "venue": "Catalyst Main Room",
@@ -8794,6 +8794,16 @@
    "image": null
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "James Durbin Bday Bash",
+   "date": "2027-01-08",
+   "time": "18:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b13857365e2e1b7aae6d9ed",
+   "price": "$15",
+   "info": "Originals, Americana",
+   "image": "https://static.wixstatic.com/media/cc50de_f883a05e33f347209d409602da03d2eb~mv2.jpg"
+  },
+  {
    "venue": "Shanty Shack Brewing",
    "title": "The California Turnaround",
    "date": "2027-01-08",
@@ -9189,7 +9199,7 @@
    "date": "2027-01-16",
    "time": "17:00",
    "url": "https://reservations.elvaquerowinery.com/events/6b1385c40540c4bf48e6d9bf",
-   "price": "$10",
+   "price": "$15",
    "info": "Rock",
    "image": "https://static.wixstatic.com/media/cc50de_8d60561265ec4d719251a7d634866733~mv2.png"
   },
@@ -9714,6 +9724,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948953840968"
   },
   {
+   "venue": "The Crepe Place",
+   "title": "Joe Ferrara",
+   "date": "2027-01-27",
+   "time": "17:30",
+   "url": "https://www.thecrepeplace.com/shows-list/joe-ferrara-friday-september-18-from-530-to-730pm-free-show-on-the-garden-stage",
+   "price": "FREE",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1786732355344-UBVBT7SUOEVJILOX1GN1/FEATURES_150909927_AR_0_DQDZXPUFAZPM.webp"
+  },
+  {
    "venue": "Rio Theatre",
    "title": "An Evening with Bonnie Garmus",
    "date": "2027-01-27",
@@ -9745,7 +9765,7 @@
   },
   {
    "venue": "The Crepe Place",
-   "title": "Satan Es Real, Dominique And The Diamonds",
+   "title": "Satan Es Real, Dominique And The Diamonds, Sean Forth",
    "date": "2027-01-27",
    "time": "20:00",
    "url": "https://www.ticketweb.com/event/satan-es-real-dominique-the-crepe-place-tickets/14419074?pl=thecrepeplace",
@@ -11342,6 +11362,16 @@
    "price": "$17",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948981202993"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Sasupake",
+   "date": "2027-04-01",
+   "time": "17:30",
+   "url": "https://www.thecrepeplace.com/shows-list/sasupake",
+   "price": "FREE",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1775319639043-1E97555P6DNJLGTY61S3/image-asset.webp"
   },
   {
    "venue": "Catalyst Main Room",
