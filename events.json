@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-15T03:14-08:00",
+ "updated": "2026-12-15T22:55-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 34
+   "count": 38
   },
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "venue": "Rio Theatre",
@@ -19,12 +19,12 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 95
+   "count": 94
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 77
+   "count": 80
   },
   {
    "venue": "Cat Alley Street",
@@ -59,7 +59,7 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 12
+   "count": 15
   },
   {
    "venue": "Shanty Shack",
@@ -7724,16 +7724,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1781801755208-QPOKNASTMUPAWDRDNTXQ/1781562597006_123_1.jpeg"
   },
   {
-   "venue": "The Crepe Place",
-   "title": "Shirley’S Gig: Dave Egan, Patti Maxine, Bob Basa, Paul Tarantino & Bill Bosch",
-   "date": "2026-12-15",
-   "time": "17:30",
-   "url": "https://www.thecrepeplace.com/shows-list/shirleys-gig-dave-egan-patti-maxine-bob-basa-bill-bosch-tuesday-october-21-from-530-to-730pm-on-the-garden-stage-free",
-   "price": "FREE",
-   "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1788727067031-R5USCJ3K28X2U8BDUAPH/Shirley%27s+Gig+%28+square+image+%29.jpeg"
-  },
-  {
    "venue": "The Sand Bar",
    "title": "David DaSilva Jam Night",
    "date": "2026-12-15",
@@ -7779,7 +7769,7 @@
    "date": "2026-12-15",
    "time": null,
    "url": "https://www.prekindle.com/event/56647-willi-carlisle-felton",
-   "price": "$20",
+   "price": "$25",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949090761000"
   },
@@ -8561,7 +8551,7 @@
    "url": "https://reservations.elvaquerowinery.com/events/6b0a401365e2e1b7aae6d99c",
    "price": "$15",
    "info": "Rockabilly",
-   "image": "https://static.wixstatic.com/media/cc50de_36023a80331240b59197482064fdc812~mv2.png"
+   "image": "https://static.wixstatic.com/media/cc50de_809f613bc01b4b77bd101564846ae4a8~mv2.png"
   },
   {
    "venue": "Cork & Fork",
@@ -8661,7 +8651,7 @@
    "url": "https://reservations.elvaquerowinery.com/events/6b13854c6aefb6aa2ae6da09",
    "price": "$10",
    "info": "Party Rock · Food: TBS",
-   "image": "https://static.wixstatic.com/media/cc50de_074fb8c184b04986b8bb9d916211a216~mv2.png"
+   "image": "https://static.wixstatic.com/media/cc50de_224809bb9a6244648a71bab531695093~mv2.png"
   },
   {
    "venue": "The Crepe Place",
@@ -8701,7 +8691,7 @@
    "url": "https://reservations.elvaquerowinery.com/events/6b2058328e7320c9c2734920",
    "price": "$10",
    "info": "CCR",
-   "image": ""
+   "image": "https://static.wixstatic.com/media/cc50de_607755a9948f4464b699a6667cca16ca~mv2.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -8982,6 +8972,16 @@
    "price": "$20",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745607730905-8ZXY292QTOOWFQILLKM6/thumbnail_Image.jpg"
+  },
+  {
+   "venue": "Catalyst Main Room",
+   "title": "Foster Cat Co., Quail Xing and The Dogwood",
+   "date": "2027-01-10",
+   "time": "19:00",
+   "url": "https://catalystclub.com/event/foster-cat-co-quail-xing-and-the-dogwood/",
+   "price": null,
+   "info": "Show: 7 pm",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-8.11.41-PM.png"
   },
   {
    "venue": "Moe's Alley",
@@ -9620,7 +9620,7 @@
    "time": "16:00",
    "url": "https://reservations.elvaquerowinery.com/events/6b138c0365e2e1b7aae6d9f8",
    "price": "$10",
-   "info": null,
+   "info": "Country",
    "image": "https://static.wixstatic.com/media/cc50de_176361982a694011b3e986607da0f608~mv2.png"
   },
   {
@@ -9834,6 +9834,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796332270025-CZCY31I2JIU0AHACDBKE/0041474037_10.jpg"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "Thursday Music with Ted Welty",
+   "date": "2027-01-28",
+   "time": "21:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b21a9148e7320c9c2734938",
+   "price": "$5",
+   "info": "Rock",
+   "image": "https://static.wixstatic.com/media/cc50de_937b68c2449e4558895276271e6c3b95~mv2.jpg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Tony Jupiter",
    "date": "2027-01-28",
@@ -9902,6 +9912,16 @@
    "price": "$10",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1777476604889-NDBYKBFFSCSX43SAECXX/ab6761610000e5ebbb52f808832b2704b2a0520c.jpg"
+  },
+  {
+   "venue": "Catalyst Atrium",
+   "title": "EMO NIGHT BROOKLYN",
+   "date": "2027-01-29",
+   "time": "21:00",
+   "url": "https://catalystclub.com/event/emo-night-brooklyn/the-catalyst-atrium/santa-cruz-california/",
+   "price": "$21.41 to $28.87",
+   "info": "Doors: 8:30 pm Show: 9 pm · Ages 18 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/KEY-ART-4x5-1.jpeg"
   },
   {
    "venue": "Felton Music Hall",
@@ -9984,6 +10004,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948943935173"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "Koastal Konnection",
+   "date": "2027-01-31",
+   "time": "16:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b13868365e2e1b7aae6d9f1",
+   "price": "$10",
+   "info": null,
+   "image": "https://static.wixstatic.com/media/cc50de_4c01297a37a1427cbc8c369f411bf7bd~mv2.png"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "Grateful",
    "date": "2027-01-31",
@@ -10002,6 +10032,16 @@
    "price": "$52.53",
    "info": "Legendary Bay Area Rock, Soul, Funk & Jazz-Infused Grooves · Doors: 6 pm Show: 7 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-sons-of-champlin.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "The Beatles’ “Abbey Road” Live & Best of the Rolling Stones’ “Hot Rocks”",
+   "date": "2027-01-31",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/the-beatles-abbey-road-live-best-of-the-rolling-stones-hot-rocks/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/1.31-banner-JPG.jpg"
   },
   {
    "venue": "Ugly Mug",
@@ -10322,6 +10362,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1775103554857-O1CRRT2VLQKWC9BB9W0F/DE4A6619%2B3.webp"
+  },
+  {
+   "venue": "El Vaquero Winery",
+   "title": "Thursday Music with Craig & Keith Rayburn (of the Rayburn Brothers)",
+   "date": "2027-02-11",
+   "time": "19:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b21ac238e7320c9c273493b",
+   "price": "$5",
+   "info": "Americana",
+   "image": "https://static.wixstatic.com/media/cc50de_888f22a78f3a4214b15f2da213928b3e~mv2.png"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -10744,6 +10794,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948899897112"
   },
   {
+   "venue": "Kuumbwa Jazz",
+   "title": "World Class Music Live Presents: DVT – Traveling Shoes",
+   "date": "2027-02-26",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/world-class-music-live-presents-dvt-traveling-shoes/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/DVT-banner.jpg"
+  },
+  {
    "venue": "Rio Theatre",
    "title": "Banff Centre Mountain Film Festival World Tour 2027",
    "date": "2027-02-26",
@@ -11035,16 +11095,6 @@
   },
   {
    "venue": "Felton Music Hall",
-   "title": "Emo Kids: The Nation's Top Emo Party Band",
-   "date": "2027-03-06",
-   "time": null,
-   "url": "https://www.prekindle.com/event/55147-emo-kids-felton",
-   "price": "$12",
-   "info": null,
-   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948899892208"
-  },
-  {
-   "venue": "Felton Music Hall",
    "title": "Grateful Shred",
    "date": "2027-03-07",
    "time": null,
@@ -11174,6 +11224,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1796760167111-TOVWVHKXMPIF7AL5HNSZ/Charities+Jo+Anna+Edmison1+PR+shot+Medium.jpeg"
   },
   {
+   "venue": "Catalyst Atrium",
+   "title": "Congress The Band",
+   "date": "2027-03-13",
+   "time": "21:00",
+   "url": "https://catalystclub.com/event/congress-the-band/the-catalyst-atrium/santa-cruz-california/",
+   "price": null,
+   "info": "Doors: 8 pm Show: 9 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/congress-the-band.jpeg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Moontricks",
    "date": "2027-03-13",
@@ -11262,6 +11322,16 @@
    "price": null,
    "info": "Our monthly Grateful Dead night! Local favorite Rosebud also plays Bob Dylan, Neil Young, The Band, Van Morrison and more.",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ca1d317941f44dd7b270126fb908218a~mv2.jpg\"]"
+  },
+  {
+   "venue": "Felton Music Hall",
+   "title": "Bungalow Collect",
+   "date": "2027-03-20",
+   "time": null,
+   "url": "https://www.prekindle.com/event/66639-bungalow-collect-felton",
+   "price": "$20",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948897973156"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -11394,6 +11464,16 @@
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/delivery.jpeg"
   },
   {
+   "venue": "Catalyst Main Room",
+   "title": "All Them Witches",
+   "date": "2027-03-29",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/all-them-witches/the-catalyst/santa-cruz-california/",
+   "price": null,
+   "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/all-them-witches.jpeg"
+  },
+  {
    "venue": "Kuumbwa Jazz",
    "title": "Meshell Ndegeocello – 7:00 PM",
    "date": "2027-03-30",
@@ -11512,6 +11592,16 @@
    "price": null,
    "info": "Doors 7:00 PM",
    "image": "https://i.ticketweb.com/i/00/13/65/67/53_Listings.jpg?v=3"
+  },
+  {
+   "venue": "Moe's Alley",
+   "title": "Moe's Alley Presents: Reverend Horton Heat w/ Bosko Baker",
+   "date": "2027-04-09",
+   "time": "21:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 8:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/70/49/23_Listings.jpg?v=2"
   },
   {
    "venue": "Moe's Alley",
@@ -11822,6 +11912,16 @@
    "price": "$32",
    "info": "with Rose Garden Funeral Party",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948970928794"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "Marc Ribot – Solo",
+   "date": "2027-05-10",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/marc-ribot-solo/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/marc-ribot-cropped.jpeg"
   },
   {
    "venue": "Felton Music Hall",
