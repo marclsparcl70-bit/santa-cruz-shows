@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:55-08:00",
+ "updated": "2026-12-16T14:05-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -9,7 +9,7 @@
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "venue": "Rio Theatre",
@@ -19,12 +19,12 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 94
+   "count": 93
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 80
+   "count": 81
   },
   {
    "venue": "Cat Alley Street",
@@ -59,7 +59,7 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "venue": "Shanty Shack",
@@ -94,12 +94,12 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "venue": "Cork & Fork",
@@ -8039,7 +8039,7 @@
    "date": "2026-12-18",
    "time": null,
    "url": "https://www.prekindle.com/event/59718-lotus-lab-winter-solstice-felton",
-   "price": "$20",
+   "price": "$22",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948916385475"
   },
@@ -8135,20 +8135,20 @@
   },
   {
    "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: jackrabbit (featuring Dermot Mulroney)",
+   "title": "Moe's Alley Presents: jackrabbit (featuring Dermot Mulroney) w/ The Henry Warde Band",
    "date": "2026-12-19",
    "time": "20:00",
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/10/18/34_Listings.jpg?v=3"
+   "image": "https://i.ticketweb.com/i/00/13/10/18/34_Listings.jpg?v=5"
   },
   {
    "venue": "The Crepe Place",
    "title": "A Very Poi Rogers Christmas",
    "date": "2026-12-19",
    "time": "20:00",
-   "url": "https://www.thecrepeplace.com/shows-list/a-very-poi-rogers-christmas-saturday-december-19-8pm-15",
+   "url": "https://www.ticketweb.com/event/a-very-poi-rogers-christmas-the-crepe-place-tickets/15120513?pl=thecrepeplace",
    "price": "$15",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1792343129088-419ZU4MPF9NJMM757DUZ/images.jpg"
@@ -9092,6 +9092,16 @@
    "price": null,
    "info": "The Howling Coyote Tour is a touring musical showcase who’s mission is to expose and promote independent talented singer-songwriters…",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_775f215cb2ea4ee68055a35595a1ab9b~mv2.png\"]"
+  },
+  {
+   "venue": "El Vaquero Winery",
+   "title": "Thursday Music with Michael Gaither and Greg Abelar",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b21a8978e7320c9c2734936",
+   "price": "$5",
+   "info": "Americana",
+   "image": "https://static.wixstatic.com/media/cc50de_9e88903819ed4ebda179dbae717719c7~mv2.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -10655,13 +10665,13 @@
   },
   {
    "venue": "Felton Music Hall",
-   "title": "The Expendables",
+   "title": "The Expendables - Raw Acoustic",
    "date": "2027-02-20",
    "time": null,
    "url": "https://www.prekindle.com/event/12436-the-expendables-felton",
    "price": "$35",
-   "info": null,
-   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948907641436"
+   "info": "with Jose Picazo",
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948896751522"
   },
   {
    "venue": "Moe's Alley",
@@ -10789,7 +10799,7 @@
    "date": "2027-02-25",
    "time": null,
    "url": "https://www.prekindle.com/event/35334-beats-antique-felton",
-   "price": "$45",
+   "price": "$35",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948899897112"
   },
@@ -11095,6 +11105,16 @@
   },
   {
    "venue": "Felton Music Hall",
+   "title": "Emo Kids: The Nation's Top Emo Party Band",
+   "date": "2027-03-06",
+   "time": null,
+   "url": "https://www.prekindle.com/event/55147-emo-kids-felton",
+   "price": "$12",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948896759806"
+  },
+  {
+   "venue": "Felton Music Hall",
    "title": "Grateful Shred",
    "date": "2027-03-07",
    "time": null,
@@ -11229,7 +11249,7 @@
    "date": "2027-03-13",
    "time": "21:00",
    "url": "https://catalystclub.com/event/congress-the-band/the-catalyst-atrium/santa-cruz-california/",
-   "price": null,
+   "price": "$28.87",
    "info": "Doors: 8 pm Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/congress-the-band.jpeg"
   },
@@ -11324,14 +11344,44 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ca1d317941f44dd7b270126fb908218a~mv2.jpg\"]"
   },
   {
+   "venue": "Moe's Alley",
+   "title": "COFFIS SPACE 5: * Two-Day Pass Only *",
+   "date": "2027-03-20",
+   "time": "20:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 7:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/70/98/83_Listings.jpg?v=2"
+  },
+  {
+   "venue": "Moe's Alley",
+   "title": "COFFIS SPACE 5: Featuring The Coffis Brothers and more!",
+   "date": "2027-03-20",
+   "time": "20:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 7:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/70/98/43_Listings.jpg?v=4"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Bungalow Collect",
    "date": "2027-03-20",
    "time": null,
    "url": "https://www.prekindle.com/event/66639-bungalow-collect-felton",
-   "price": "$20",
+   "price": "$12",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948897973156"
+  },
+  {
+   "venue": "Moe's Alley",
+   "title": "COFFIS SPACE 5: Sunday Matinee w/ The Coffis Brothers and more!",
+   "date": "2027-03-21",
+   "time": "16:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 3:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/70/98/53_Listings.jpg?v=4"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -11469,7 +11519,7 @@
    "date": "2027-03-29",
    "time": "20:00",
    "url": "https://catalystclub.com/event/all-them-witches/the-catalyst/santa-cruz-california/",
-   "price": null,
+   "price": "$46.10",
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/all-them-witches.jpeg"
   },
@@ -11539,7 +11589,7 @@
    "date": "2027-04-01",
    "time": null,
    "url": "https://www.prekindle.com/event/39446-sara-watkins-felton",
-   "price": "$30",
+   "price": "$27",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948899358195"
   },
@@ -12082,6 +12132,16 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/Kahil-ElZabar-David-Murray-cropped.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
+   "title": "Dolphin Hyperspace",
+   "date": "2027-06-04",
+   "time": "20:00",
+   "url": "https://www.kuumbwajazz.org/calendar/dolphin-hyperspace/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/dolphin-hyperspace-cropped.jpg"
   },
   {
    "venue": "Kuumbwa Jazz",
