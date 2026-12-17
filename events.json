@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T14:05-08:00",
+ "updated": "2026-12-17T10:52-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "venue": "Moe's Alley",
@@ -19,7 +19,7 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 93
+   "count": 95
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -34,7 +34,7 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 62
+   "count": 63
   },
   {
    "venue": "Woodhouse",
@@ -44,7 +44,7 @@
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "venue": "Discretion Brewing",
@@ -59,7 +59,7 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "venue": "Shanty Shack",
@@ -68,8 +68,8 @@
   },
   {
    "venue": "UCSC Recital Hall",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "venue": "Quarry Amphitheater",
@@ -99,12 +99,12 @@
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "venue": "Lumos Candlelight",
@@ -7904,16 +7904,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1794616165804-VU0R04X09WHRQTQP6T7O/IMG_4588.jpg"
   },
   {
-   "venue": "UCSC Recital Hall",
-   "title": "A Celtic Christmas",
-   "date": "2026-12-17",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/celtic-christmas-2026/",
-   "price": null,
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/Alyssa-cetner-stage-e1762201103901.jpeg"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "The Ooo-Maus, Magick Blues Band, Hod & The Helpers",
    "date": "2026-12-17",
@@ -7929,7 +7919,7 @@
    "date": "2026-12-17",
    "time": null,
    "url": "https://www.prekindle.com/event/16375-pokey-lafarge-felton",
-   "price": "$32",
+   "price": "$40",
    "info": "with Cicada Rhythm",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949151284236"
   },
@@ -8271,7 +8261,7 @@
    "url": "https://thesandbarcapitola.com/event/john-micheal-open-jam-3/",
    "price": null,
    "info": null,
-   "image": "https://thesandbarcapitola.com/wp-content/uploads/2026/03/johnnew.jpg"
+   "image": "https://thesandbarcapitola.com/wp-content/uploads/2026/12/IMG_3344.jpeg"
   },
   {
    "venue": "Ugly Mug",
@@ -8751,7 +8741,7 @@
    "url": "https://www.thecrepeplace.com/shows-list/matt-hartle-mike-owens-funk-band-tuesday-september-1-28pm-10",
    "price": "$10",
    "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796335785588-8ZCT8GB9HKLQZI4R6XII/images.jpg"
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797477995138-441U6ND8MM7V0V2ZCB84/Jan+%281%29.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -8824,6 +8814,16 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_41aa2721e3184e17ac58a2cb861aa217~mv2.webp\"]"
   },
   {
+   "venue": "Catalyst Main Room",
+   "title": "Jaded, Universe, Burnout, 2TH and Gavin Turner",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "url": "https://catalystclub.com/event/jaded-universe-burnout-2th-and-gavin-turner/the-catalyst/santa-cruz-california/",
+   "price": "$21.41",
+   "info": "Doors: 6 pm Show: 7 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/jaded-universe-burnout-2th-and-gavin-turner.jpeg"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "(((folkYEAH))) Presents: THE LOVED ONES",
    "date": "2027-01-08",
@@ -8875,7 +8875,7 @@
   },
   {
    "venue": "El Vaquero Winery",
-   "title": "Swagtones",
+   "title": "Swag Tones",
    "date": "2027-01-09",
    "time": "17:00",
    "url": "https://reservations.elvaquerowinery.com/events/6b13858f0540c4bf48e6d9bd",
@@ -8931,7 +8931,7 @@
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/69/90/33_Listings.jpg?v=5"
+   "image": "https://i.ticketweb.com/i/00/13/69/90/33_Listings.jpg?v=6"
   },
   {
    "venue": "The Crepe Place",
@@ -8962,6 +8962,16 @@
    "price": null,
    "info": "Out of Santa Cruz, California, The EarthTones sweet harmonies and soulful rhythms draw inspiration from 60’s era Jamaican music. Members…",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_32438fe746614673ae59c13f1f052d86~mv2.jpeg\"]"
+  },
+  {
+   "venue": "El Vaquero Winery",
+   "title": "Big Bad Wolf",
+   "date": "2027-01-10",
+   "time": "16:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b2336738e7320c9c2734957",
+   "price": "$10",
+   "info": "Rock",
+   "image": "https://static.wixstatic.com/media/cc50de_7b93cc6b05ef4e32966bc0bb9641c592~mv2.png"
   },
   {
    "venue": "The Crepe Place",
@@ -9375,13 +9385,13 @@
   },
   {
    "venue": "The Crepe Place",
-   "title": "The Sunstroke Serenaders",
+   "title": "Young And On The Way",
    "date": "2027-01-18",
    "time": "20:00",
    "url": "https://www.thecrepeplace.com/shows-list/the-sunstroke-serenaders-monday-january-18-8pm-10",
    "price": "$10",
    "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1793564210729-0D6LMW52NF1VI7HWIOET/images.jpg"
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797528343693-W90FWMEHZ590HJ8VERLG/images.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -9461,7 +9471,7 @@
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 7:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/15/27/24_Listings.jpg?v=2"
+   "image": "https://i.ticketweb.com/i/00/13/15/27/24_Listings.jpg?v=3"
   },
   {
    "venue": "The Crepe Place",
@@ -9724,16 +9734,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745725872059-JCAHK7F5OZ2DDAZXLHOY/Screenshot%2B2025-01-13%2Bat%2B11.52.46%E2%80%AFAM.png"
   },
   {
-   "venue": "UCSC Recital Hall",
-   "title": "Martin Luther King Jr. Convocation",
-   "date": "2027-01-26",
-   "time": "18:00",
-   "url": "https://events.ucsc.edu/event/mlkconvocation2027/",
-   "price": "Free",
-   "info": null,
-   "image": null
-  },
-  {
    "venue": "Kuumbwa Jazz",
    "title": "Master Class: Michel Petrucciani’s ‘Kuumbwa’ – The Story Behind the Album",
    "date": "2027-01-26",
@@ -9931,7 +9931,7 @@
    "url": "https://catalystclub.com/event/emo-night-brooklyn/the-catalyst-atrium/santa-cruz-california/",
    "price": "$21.41 to $28.87",
    "info": "Doors: 8:30 pm Show: 9 pm · Ages 18 and up",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/12/KEY-ART-4x5-1.jpeg"
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/emo-night-brooklyn.jpeg"
   },
   {
    "venue": "Felton Music Hall",
@@ -10394,6 +10394,16 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/08/nella-cropped.jpg"
   },
   {
+   "venue": "Moe's Alley",
+   "title": "(((folkYEAH!))) Presents: Chuck Prophet & The Make Out Quartet",
+   "date": "2027-02-11",
+   "time": "20:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 7:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/70/99/43_Listings.jpg?v=6"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Pity Party (Girls Club)",
    "date": "2027-02-11",
@@ -10422,6 +10432,16 @@
    "price": null,
    "info": "Doors 7:00 PM",
    "image": "https://i.ticketweb.com/i/00/13/07/27/64_Listings.jpg?v=6"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Supernaut",
+   "date": "2027-02-12",
+   "time": "20:00",
+   "url": "https://www.thecrepeplace.com/shows-list/supernaut-dark-satellite-saturday-october-18-8pm-10",
+   "price": "$10",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1755360181445-9J29DI04H4VFV68MT66E/a0091783257_16.jpg"
   },
   {
    "venue": "Felton Music Hall",
@@ -10592,16 +10612,6 @@
    "price": null,
    "info": "Doors 8:00 PM",
    "image": "https://i.ticketweb.com/i/00/13/07/41/74_Listings.jpg?v=7"
-  },
-  {
-   "venue": "UCSC Recital Hall",
-   "title": "“One Night Only” Music Faculty Guitar Concert with William Coulter and Christopher Mallett",
-   "date": "2027-02-19",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/ono-guitar-2026-27/",
-   "price": "Free – $12",
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Copy-of-UCSC-Classical-Guitar-Ensemble.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -10844,16 +10854,6 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948971288152"
   },
   {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Family Opera—Maurice Ravel’s “L’Enfant et les Sortiléges” (The Child and the Spells)",
-   "date": "2027-02-27",
-   "time": "13:00",
-   "url": "https://events.ucsc.edu/event/family-opera/2027-02-27/3/",
-   "price": "Free",
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Placeholder-image-for-family-opera.jpg"
-  },
-  {
    "venue": "Rio Theatre",
    "title": "Banff Centre Mountain Film Festival World Tour 2027",
    "date": "2027-02-27",
@@ -10944,26 +10944,6 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/09/TYREEK_McDOLE-cropped.jpg"
   },
   {
-   "venue": "UCSC Recital Hall",
-   "title": "Music Department Ensemble Showcase Concert",
-   "date": "2027-03-01",
-   "time": "19:00",
-   "url": "https://events.ucsc.edu/event/ensemble-showcase-winter-2027/",
-   "price": "Free",
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/11-21-24-UCSC-Orchestra-CL-013-scaled.jpg"
-  },
-  {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Orchestra",
-   "date": "2027-03-02",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/orchestra-winter-2026-27/",
-   "price": "Free – $12",
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/11-21-24-UCSC-Orchestra-CL-004-scaled.jpg"
-  },
-  {
    "venue": "Catalyst Atrium",
    "title": "CODEFENDANTS + Jakob Nowell and THE CASTLE",
    "date": "2027-03-02",
@@ -10982,6 +10962,16 @@
    "price": "$35",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948944955924"
+  },
+  {
+   "venue": "Felton Music Hall",
+   "title": "Slater",
+   "date": "2027-03-03",
+   "time": null,
+   "url": "https://www.prekindle.com/event/19852-slater-felton",
+   "price": "$18",
+   "info": null,
+   "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948897929073"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -11034,14 +11024,14 @@
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1796844560137-5TKSC1K47U9UBS8FAOFU/Michael+Pollan+RIO+copy.jpg"
   },
   {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Wind Ensemble",
+   "venue": "The Crepe Place",
+   "title": "(((folkYEAH))) Presents: MICK TURNER & PAPA M",
    "date": "2027-03-05",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/wind-winter-2026-27/",
-   "price": "$5 – $12",
+   "time": "19:00",
+   "url": "https://www.ticketweb.com/event/folkyeah-presents-mick-turner-the-crepe-place-tickets/15124973?pl=thecrepeplace",
+   "price": "$22",
    "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/01/ucsc-wind-ensemble-performing-now-v0-0qcuq77s204c1-e1770757738276.webp"
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797478276269-4WFFJJHTOLMUSE7Q42LX/mick+turner+papa+m+sc+%281%29.png"
   },
   {
    "venue": "Catalyst Main Room",
@@ -11072,16 +11062,6 @@
    "price": "$22",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948934378547"
-  },
-  {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Jazz Combos",
-   "date": "2027-03-06",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/jazz-combos-winter-2026-27/",
-   "price": "$5 – $12",
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/trumpet-players-GettyImages-817616438-scaled-e1760989701552.jpg"
   },
   {
    "venue": "Catalyst Atrium",
@@ -11184,16 +11164,6 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948935508220"
   },
   {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Concert Choir",
-   "date": "2027-03-12",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/concert-choir-winter-2026-27/",
-   "price": "$5 – $12",
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/choral-book-GettyImages-1447119629.jpg"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "Flat Sun Society, Rio And The Soup",
    "date": "2027-03-12",
@@ -11224,16 +11194,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797280058172-KVOWK1NLNCO5A594Q9FA/DEFAULT_Gwenifer_Raymond_tour_admat_2027_Spring.jpeg"
   },
   {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Chamber Singers",
-   "date": "2027-03-13",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/ucsc-chamber-singers-3/",
-   "price": "Free – $12",
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/singers-mics-GettyImages-183305123.jpg"
-  },
-  {
    "venue": "Rio Theatre",
    "title": "The Charities",
    "date": "2027-03-13",
@@ -11262,16 +11222,6 @@
    "price": "$24",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948945459275"
-  },
-  {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Jazz Big Band—with guest artist Dann Zinn, renowned Bay Area saxophonist/flutist",
-   "date": "2027-03-14",
-   "time": "15:00",
-   "url": "https://events.ucsc.edu/event/jazz-big-band-with-dann-zinn/",
-   "price": "Free – $12",
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Photo-16x9-of-Dann-Zinn.png"
   },
   {
    "venue": "Rio Theatre",
@@ -11332,6 +11282,16 @@
    "price": "$25+",
    "info": "Veterans Memorial Building, Santa Cruz",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzUvMC8yMS8xOS84MjYvUmFja011bHRpcGFydDIwMjYxMjA1LTY1LTh1NDY0OC5qcGciXV0"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Sister Psycho, Audio37",
+   "date": "2027-03-19",
+   "time": "20:00",
+   "url": "https://www.ticketweb.com/event/sister-psycho-audio37-the-crepe-place-tickets/15124953?pl=thecrepeplace",
+   "price": "$15",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797477594642-V2AS35ZCPA7ODED5OZ4O/band-photo-4.webp"
   },
   {
    "venue": "Shanty Shack Brewing",
@@ -11519,7 +11479,7 @@
    "date": "2027-03-29",
    "time": "20:00",
    "url": "https://catalystclub.com/event/all-them-witches/the-catalyst/santa-cruz-california/",
-   "price": "$46.10",
+   "price": null,
    "info": "Doors: 7 pm Show: 8 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/all-them-witches.jpeg"
   },
@@ -11651,7 +11611,7 @@
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/70/49/23_Listings.jpg?v=2"
+   "image": "https://i.ticketweb.com/i/00/13/70/49/23_Listings.jpg?v=3"
   },
   {
    "venue": "Moe's Alley",
@@ -12082,46 +12042,6 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/Allison-Miller-cropped.jpg"
-  },
-  {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Spring Opera—A Gentleman’s Guide to Love and Murder",
-   "date": "2027-05-27",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/spring-opera-2027/2027-05-27/",
-   "price": null,
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
-  },
-  {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Spring Opera—A Gentleman’s Guide to Love and Murder",
-   "date": "2027-05-28",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/spring-opera-2027/2027-05-28/",
-   "price": null,
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
-  },
-  {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Spring Opera—A Gentleman’s Guide to Love and Murder",
-   "date": "2027-05-29",
-   "time": "19:30",
-   "url": "https://events.ucsc.edu/event/spring-opera-2027/2027-05-29/",
-   "price": null,
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
-  },
-  {
-   "venue": "UCSC Recital Hall",
-   "title": "UCSC Spring Opera—A Gentleman’s Guide to Love and Murder",
-   "date": "2027-05-30",
-   "time": "15:00",
-   "url": "https://events.ucsc.edu/event/spring-opera-2027/2027-05-30/",
-   "price": null,
-   "info": null,
-   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
   },
   {
    "venue": "Kuumbwa Jazz",
