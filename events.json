@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:12-08:00",
+ "updated": "2026-12-21T13:57-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -19,7 +19,7 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 95
+   "count": 94
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -28,8 +28,8 @@
   },
   {
    "venue": "Cat Alley Street",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "count": 0
   },
   {
    "venue": "Felton Music Hall",
@@ -39,27 +39,27 @@
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 5
+   "count": 13
   },
   {
    "venue": "Discretion Brewing",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "venue": "Mission West",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 0
   },
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "venue": "Shanty Shack",
@@ -89,7 +89,7 @@
   {
    "venue": "Henfling's Tavern",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "venue": "Ugly Mug",
@@ -99,12 +99,12 @@
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 13
+   "count": 11
   },
   {
    "venue": "Lumos Candlelight",
@@ -8324,6 +8324,16 @@
    "image": null
   },
   {
+   "venue": "Woodhouse",
+   "title": "A Very Vintage Twistmas",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "Join Kylan DeGhetaldi and special guests for a lively musical vintage Christmas tribute",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1797886523792-5OHHIYILZGDXCN8ONM41/Vintage.jpg?format=750w"
+  },
+  {
    "venue": "Shanty Shack Brewing",
    "title": "Santa Cruz Swing",
    "date": "2026-12-24",
@@ -8605,7 +8615,7 @@
   },
   {
    "venue": "Henfling's Tavern",
-   "title": "New Year's Eve Funk Party with California Jay & The Dynasty Band",
+   "title": "California Jay, The Dynasty Band",
    "date": "2026-12-31",
    "time": "20:30",
    "url": "https://www.localgroove.live/event/henflings-2026-12-31-new-year-s-eve-funk-party-with-california-jay-the-dynasty-band",
@@ -8615,13 +8625,13 @@
   },
   {
    "venue": "Moe's Alley",
-   "title": "Moe's Alley's NYE Bash with Wooster!",
+   "title": "Moe's Alley's NYE Bash with Wooster + Mr. Bounceman",
    "date": "2026-12-31",
    "time": "21:00",
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/03/10/44_Listings.jpg?v=6"
+   "image": "https://i.ticketweb.com/i/00/13/03/10/44_Listings.jpg?v=8"
   },
   {
    "venue": "The Crepe Place",
@@ -8762,6 +8772,16 @@
    "price": "$10",
    "info": "CCR",
    "image": "https://static.wixstatic.com/media/cc50de_607755a9948f4464b699a6667cca16ca~mv2.jpg"
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "Salsa by The Sea Afterparty",
+   "date": "2027-01-03",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/salsa-by-the-sea-afterparty-1-jb89k-k8j3p-5ace6-sm7rs-4mczx-a32r8-lnga8-hej4b-xs3pk",
+   "price": null,
+   "info": "Every Sunday evening join us for the Salsa by The Sea Afterparty. Featuring various local DJ’s.",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1784240509849-9RBB9NH064NG89YFZUSN/IMG_20260716_151753.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -9024,6 +9044,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1775576991487-H05OKF1BYJGRA1F5LO33/E5F87844-822B-4793-B077-CA4BEB581771.png"
   },
   {
+   "venue": "Abbott Square",
+   "title": "Cruz Quartet",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/cruz-quartet",
+   "price": null,
+   "info": "Maxwell Goldfield Brown’s Cruz Quartet A lovely evening of jazz and Abbott vibes.",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1797802066835-QC8458LW5XV06G368OK5/6-3.png"
+  },
+  {
    "venue": "Cork & Fork",
    "title": "Vinny Johnson Blues Band",
    "date": "2027-01-09",
@@ -9122,6 +9152,16 @@
    "price": "$10",
    "info": "Rock",
    "image": "https://static.wixstatic.com/media/cc50de_7b93cc6b05ef4e32966bc0bb9641c592~mv2.png"
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "Salsa by The Sea Afterparty",
+   "date": "2027-01-10",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/salsa-by-the-sea-afterparty-1-jb89k-k8j3p-5ace6-sm7rs-4mczx-a32r8-lnga8-hej4b-sczcx",
+   "price": null,
+   "info": "Every Sunday evening join us for the Salsa by The Sea Afterparty. Featuring various local DJ’s.",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1784240509849-9RBB9NH064NG89YFZUSN/IMG_20260716_151753.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -9544,6 +9584,16 @@
    "image": "https://i.ticketweb.com/i/00/13/15/95/34_Listings.jpg?v=3"
   },
   {
+   "venue": "Abbott Square",
+   "title": "Salsa by The Sea Afterparty",
+   "date": "2027-01-17",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/salsa-by-the-sea-afterparty-1-jb89k-k8j3p-5ace6-sm7rs-4mczx-a32r8-lnga8-hej4b-xs3pk-wnzh7",
+   "price": null,
+   "info": "Every Sunday evening join us for the Salsa by The Sea Afterparty. Featuring various local DJ’s.",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1784240509849-9RBB9NH064NG89YFZUSN/IMG_20260716_151753.jpg"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "Grateful",
    "date": "2027-01-17",
@@ -9692,6 +9742,16 @@
    "price": null,
    "info": "Live Music 5:30-7:30pm",
    "image": null
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "Vintage Point",
+   "date": "2027-01-22",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/vintage-point",
+   "price": null,
+   "info": "Vintage Point, is a group of talented musicians who share the love of a well written song… Great sounds+ Great Vibes!",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1766363562102-QYGT1HMPDBF8OBGBULYB/Vintagepoint.jpg"
   },
   {
    "venue": "Shanty Shack Brewing",
@@ -9902,6 +9962,16 @@
    "price": "$10",
    "info": "Country",
    "image": "https://static.wixstatic.com/media/cc50de_176361982a694011b3e986607da0f608~mv2.png"
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "Salsa by The Sea Afterparty",
+   "date": "2027-01-24",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/salsa-by-the-sea-afterparty-1-jb89k-k8j3p-5ace6-sm7rs-4mczx-a32r8-lnga8-hej4b-xs3pk-wnzh7-fgkz6",
+   "price": null,
+   "info": "Every Sunday evening join us for the Salsa by The Sea Afterparty. Featuring various local DJ’s.",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1784240509849-9RBB9NH064NG89YFZUSN/IMG_20260716_151753.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -10254,6 +10324,16 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ee37dbbcd5c84712b399420676636909~mv2.jpeg\"]"
   },
   {
+   "venue": "Abbott Square",
+   "title": "Funkyard",
+   "date": "2027-01-30",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/funkyard",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1797810015901-4CFL8M5FR2FKAN7I5VE5/funkyard.jpg"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "(((folkYEAH))) Presents: ELEPHANT STONE",
    "date": "2027-01-30",
@@ -10332,6 +10412,16 @@
    "price": "$10",
    "info": null,
    "image": "https://static.wixstatic.com/media/cc50de_4c01297a37a1427cbc8c369f411bf7bd~mv2.png"
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "Salsa by The Sea Afterparty",
+   "date": "2027-01-31",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/salsa-by-the-sea-afterparty-1-jb89k-k8j3p-5ace6-sm7rs-4mczx-a32r8-lnga8-hej4b-xs3pk-wnzh7-fgkz6-ktnsr-ezt4b",
+   "price": null,
+   "info": "Every Sunday evening join us for the Salsa by The Sea Afterparty. Featuring various local DJ’s.",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1784240509849-9RBB9NH064NG89YFZUSN/IMG_20260716_151753.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -10492,6 +10582,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797618576888-SI04T9MGCN97TQZKS3NG/The%2BJADe%2BTrio%2Bedit.webp"
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "The Rumba Madre",
+   "date": "2027-02-05",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/the-rumba-madre",
+   "price": null,
+   "info": "The Rumba Madre is a genre-bending project that fuses punk rock energy with the soul of Latin American tradition. Blending mariachi…",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1797808869027-CVSPRL402E8FUTT31SEH/TheRumbaMadre.jpg"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -11022,6 +11122,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1769920371250-42KALUNTJXJL7M33ORVX/Jenny%2BO%2527Leary%2BQuartet%2B.jpg"
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "CASANOSTRA",
+   "date": "2027-02-20",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/casanostra",
+   "price": null,
+   "info": "CASANOSTRA is a Eugene based band performing virtuoso international music, a journey throughout world cultures Priyo- Lead Guitar and…",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1769834321216-EPXDRSIF6UO0VXV2HI2X/casanostra.jpg"
   },
   {
    "venue": "The Crepe Place",
