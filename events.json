@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:57-08:00",
+ "updated": "2026-12-22T12:15-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -9,7 +9,7 @@
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "venue": "Rio Theatre",
@@ -39,7 +39,7 @@
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "venue": "Abbott Square",
@@ -94,12 +94,12 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "venue": "The Sand Bar",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "venue": "Cork & Fork",
@@ -8610,8 +8610,8 @@
    "time": "19:30",
    "url": "https://catalystclub.com/event/new-years-eve-party/the-catalyst/santa-cruz-california/",
    "price": "$76.59 to $597.15",
-   "info": "Dance into 2027 with a live Bruno Mars tribute, the Isaah Picket Band and a midnight champagne toast. · Show: 7:30 pm · Ages 16 and up",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/11/IG-Post.png"
+   "info": "Every Party Enjoys Its Own Private Table and Reserved Seating! · Show: 7:30 pm · Ages 16 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/new-years-eve-party-1.jpeg"
   },
   {
    "venue": "Henfling's Tavern",
@@ -8745,13 +8745,13 @@
   },
   {
    "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Big Sandy & His Fly-Rite Boys",
+   "title": "Moe's Alley Presents: Big Sandy & His Fly-Rite Boys w/ El Brick",
    "date": "2027-01-02",
    "time": "21:00",
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/70/46/93_Listings.jpg?v=6"
+   "image": "https://i.ticketweb.com/i/00/13/70/46/93_Listings.jpg?v=8"
   },
   {
    "venue": "Discretion Brewing",
@@ -8975,10 +8975,10 @@
   },
   {
    "venue": "Catalyst Atrium",
-   "title": "Kit Major, The Anti Groupies, Perch & Enemy of my Enemy",
+   "title": "Kit Major, The Anti Groupies, Enemy of my Enemy & Repetitive Behavior",
    "date": "2027-01-08",
    "time": "19:30",
-   "url": "https://catalystclub.com/event/kit-major-the-anti-groupies-perch-enemy-of-my-enemy/the-catalyst-atrium/santa-cruz-california/",
+   "url": "https://catalystclub.com/event/kit-major-the-anti-groupies-enemy-of-my-enemy-repetitive-behavior/the-catalyst-atrium/santa-cruz-california/",
    "price": "$21.41",
    "info": "Doors: 6:30 pm Show: 7:30 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/kit-major-the-anti-groupies-perch-enemy-of-my-enemy.jpeg"
@@ -9429,7 +9429,7 @@
    "date": "2027-01-15",
    "time": null,
    "url": "https://www.prekindle.com/event/13112-gimme-gimme-disco-felton",
-   "price": "$17",
+   "price": "$18",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948924742010"
   },
@@ -11012,6 +11012,16 @@
    "price": "$15",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797613975298-KW45KZN2KOM4K9M739QB/images.jpg"
+  },
+  {
+   "venue": "Moe's Alley",
+   "title": "Rock The Cumbias with Spaghetti Cumbia, The Rumba Madre + Flaco el Jandro",
+   "date": "2027-02-18",
+   "time": "20:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 7:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/71/97/03_Listings.jpg?v=3"
   },
   {
    "venue": "The Crepe Place",
