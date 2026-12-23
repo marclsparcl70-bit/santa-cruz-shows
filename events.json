@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:15-08:00",
+ "updated": "2026-12-23T11:49-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -9,7 +9,7 @@
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 30
+   "count": 32
   },
   {
    "venue": "Rio Theatre",
@@ -19,12 +19,12 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 94
+   "count": 93
   },
   {
    "venue": "Kuumbwa Jazz",
    "ok": true,
-   "count": 81
+   "count": 82
   },
   {
    "venue": "Cat Alley Street",
@@ -59,7 +59,7 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "venue": "Shanty Shack",
@@ -8609,7 +8609,7 @@
    "date": "2026-12-31",
    "time": "19:30",
    "url": "https://catalystclub.com/event/new-years-eve-party/the-catalyst/santa-cruz-california/",
-   "price": "$76.59 to $597.15",
+   "price": "$94.95 to $603.03",
    "info": "Every Party Enjoys Its Own Private Table and Reserved Seating! · Show: 7:30 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/new-years-eve-party-1.jpeg"
   },
@@ -10204,6 +10204,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1797721145262-P86VBZASOCMZS7XKVZI4/IMG_1271.jpeg"
   },
   {
+   "venue": "Moe's Alley",
+   "title": "Moe's Alley Presents; Jive Machine w/ Trianna Feruza & The Heavy Hitters",
+   "date": "2027-01-28",
+   "time": "20:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 7:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/72/25/83_Listings.jpg?v=3"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "Audio37, Beso Negro",
    "date": "2027-01-28",
@@ -10300,7 +10310,7 @@
    "time": "21:00",
    "url": "https://catalystclub.com/event/emo-night-brooklyn/the-catalyst-atrium/santa-cruz-california/",
    "price": "$21.41 to $28.87",
-   "info": "Doors: 8:30 pm Show: 9 pm · Ages 18 and up",
+   "info": "The Ultimate Emo & Pop-Punk Dance Party · Doors: 8:30 pm Show: 9 pm · Ages 18 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/12/emo-night-brooklyn.jpeg"
   },
   {
@@ -10322,6 +10332,16 @@
    "price": null,
    "info": "The Beer Scouts are 3 great guys with 4 great chords! The Beer Scouts are an original act , but play lots of cover tunes as…",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ee37dbbcd5c84712b399420676636909~mv2.jpeg\"]"
+  },
+  {
+   "venue": "El Vaquero Winery",
+   "title": "Joint Chiefs",
+   "date": "2027-01-30",
+   "time": "17:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b13864c6aefb6aa2ae6da0d",
+   "price": "$10",
+   "info": "Funk",
+   "image": "https://static.wixstatic.com/media/cc50de_3a86fc93e41741a3869cdcbe87050c10~mv2.png"
   },
   {
    "venue": "Abbott Square",
@@ -10515,6 +10535,16 @@
   },
   {
    "venue": "Kuumbwa Jazz",
+   "title": "An Evening in Conversation with Anamarie Sayre",
+   "date": "2027-02-03",
+   "time": "19:00",
+   "url": "https://www.kuumbwajazz.org/calendar/an-evening-in-conversation-with-anamarie-sayre/",
+   "price": null,
+   "info": null,
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/12/A2039F0C-80A2-4B8D-A916-0FC4B0DBAB86_1_201_a.jpeg"
+  },
+  {
+   "venue": "Kuumbwa Jazz",
    "title": "Nicole McCabe Quartet",
    "date": "2027-02-04",
    "time": "19:00",
@@ -10601,7 +10631,7 @@
    "url": "https://www.kuumbwajazz.org/calendar/champian-fulton-2/",
    "price": null,
    "info": null,
-   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2023/08/Champian-Fulton-1.jpeg"
+   "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/08/1AD4BFD3-121B-480A-9EB5-C42838212EDA_1_201_a.jpeg"
   },
   {
    "venue": "The Crepe Place",
@@ -10622,6 +10652,16 @@
    "price": "$44.94 to $159.07",
    "info": "Broken Hearted Boys Tour with Shwayze & Damn Skippy | Hip-Hop, Reggae & Funk · Doors: 8 pm Show: 9 pm · Ages 16 and up",
    "image": "https://catalystclub.com/wp-content/uploads/2026/10/little-stranger.jpeg"
+  },
+  {
+   "venue": "Moe's Alley",
+   "title": "Moe's Alley Presents: Broken Compass",
+   "date": "2027-02-05",
+   "time": "21:00",
+   "url": "https://moesalley.com/calendar",
+   "price": null,
+   "info": "Doors 8:00 PM",
+   "image": "https://i.ticketweb.com/i/00/13/72/25/53_Listings.jpg?v=3"
   },
   {
    "venue": "Felton Music Hall",
@@ -11122,6 +11162,16 @@
    "price": null,
    "info": "Our monthly Grateful Dead night! Local favorite Rosebud also plays Bob Dylan, Neil Young, The Band, Van Morrison and more.",
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_ca1d317941f44dd7b270126fb908218a~mv2.jpg\"]"
+  },
+  {
+   "venue": "El Vaquero Winery",
+   "title": "Fishhook",
+   "date": "2027-02-20",
+   "time": "17:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b245c8338092a656dd1a6b8",
+   "price": "$10",
+   "info": "Rock",
+   "image": "https://static.wixstatic.com/media/cc50de_54f63b6561ef463b82e0529dc9d1a381~mv2.png"
   },
   {
    "venue": "The Crepe Place",
