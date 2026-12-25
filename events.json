@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T11:50-08:00",
+ "updated": "2026-12-25T11:38-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "venue": "Moe's Alley",
@@ -28,8 +28,8 @@
   },
   {
    "venue": "Cat Alley Street",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "venue": "Felton Music Hall",
@@ -64,12 +64,12 @@
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "venue": "UCSC Recital Hall",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "count": 15
   },
   {
    "venue": "Quarry Amphitheater",
@@ -9994,16 +9994,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745600052491-IN7B94EEVMAQ0CQ0KQS0/thumbnail_Image.jpg"
   },
   {
-   "venue": "Catalyst Main Room",
-   "title": "Curb Creeps, No Potential, & Violent Handjob",
-   "date": "2027-01-24",
-   "time": "19:00",
-   "url": "https://catalystclub.com/event/curb-creeps-no-potential-violent-handjob/",
-   "price": "$10 At the door",
-   "info": "Show: 7 pm · All ages, 21+ at the bar.",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-9.02.22-PM.png"
-  },
-  {
    "venue": "Kuumbwa Jazz",
    "title": "Voyage Hot Club",
    "date": "2027-01-24",
@@ -10072,6 +10062,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1745725872059-JCAHK7F5OZ2DDAZXLHOY/Screenshot%2B2025-01-13%2Bat%2B11.52.46%E2%80%AFAM.png"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "Martin Luther King Jr. Convocation",
+   "date": "2027-01-26",
+   "time": "18:00",
+   "url": "https://events.ucsc.edu/event/mlkconvocation2027/",
+   "price": "Free",
+   "info": null,
+   "image": null
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -11124,6 +11124,16 @@
    "image": "https://i.ticketweb.com/i/00/13/07/41/74_Listings.jpg?v=7"
   },
   {
+   "venue": "UCSC Recital Hall",
+   "title": "“One Night Only” Music Faculty Guitar Concert with William Coulter and Christopher Mallett",
+   "date": "2027-02-19",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/ono-guitar-2026-27/",
+   "price": "Free – $12",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Copy-of-UCSC-Classical-Guitar-Ensemble.jpg"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "Powerplant, Faze",
    "date": "2027-02-19",
@@ -11394,6 +11404,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948971288152"
   },
   {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Family Opera—Maurice Ravel’s “L’Enfant et les Sortiléges” (The Child and the Spells)",
+   "date": "2027-02-27",
+   "time": "13:00",
+   "url": "https://events.ucsc.edu/event/family-opera/2027-02-27/3/",
+   "price": "Free",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Placeholder-image-for-family-opera.jpg"
+  },
+  {
    "venue": "Rio Theatre",
    "title": "Banff Centre Mountain Film Festival World Tour 2027",
    "date": "2027-02-27",
@@ -11482,6 +11502,26 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/09/TYREEK_McDOLE-cropped.jpg"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "Music Department Ensemble Showcase Concert",
+   "date": "2027-03-01",
+   "time": "19:00",
+   "url": "https://events.ucsc.edu/event/ensemble-showcase-winter-2027/",
+   "price": "Free",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/11-21-24-UCSC-Orchestra-CL-013-scaled.jpg"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Orchestra",
+   "date": "2027-03-02",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/orchestra-winter-2026-27/",
+   "price": "Free – $12",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/11-21-24-UCSC-Orchestra-CL-004-scaled.jpg"
   },
   {
    "venue": "Catalyst Atrium",
@@ -11574,6 +11614,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797478276269-4WFFJJHTOLMUSE7Q42LX/mick+turner+papa+m+sc+%281%29.png"
   },
   {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Wind Ensemble",
+   "date": "2027-03-05",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/wind-winter-2026-27/",
+   "price": "$5 – $12",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/01/ucsc-wind-ensemble-performing-now-v0-0qcuq77s204c1-e1770757738276.webp"
+  },
+  {
    "venue": "Catalyst Main Room",
    "title": "Melvin Seals & JGB with special guest Kanika Moore",
    "date": "2027-03-05",
@@ -11602,6 +11652,16 @@
    "price": "$22",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948934378547"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Jazz Combos",
+   "date": "2027-03-06",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/jazz-combos-winter-2026-27/",
+   "price": "$5 – $12",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/trumpet-players-GettyImages-817616438-scaled-e1760989701552.jpg"
   },
   {
    "venue": "Catalyst Atrium",
@@ -11724,6 +11784,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1779031332070-NHSQRX2WT8G9ZTRK79BZ/pattimaxine.jpg"
   },
   {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Concert Choir",
+   "date": "2027-03-12",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/concert-choir-winter-2026-27/",
+   "price": "$5 – $12",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/choral-book-GettyImages-1447119629.jpg"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "Flat Sun Society, Rio And The Soup",
    "date": "2027-03-12",
@@ -11754,6 +11824,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797280058172-KVOWK1NLNCO5A594Q9FA/DEFAULT_Gwenifer_Raymond_tour_admat_2027_Spring.jpeg"
   },
   {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Chamber Singers",
+   "date": "2027-03-13",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/ucsc-chamber-singers-3/",
+   "price": "Free – $12",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2025/10/singers-mics-GettyImages-183305123.jpg"
+  },
+  {
    "venue": "Rio Theatre",
    "title": "The Charities",
    "date": "2027-03-13",
@@ -11782,6 +11862,16 @@
    "price": "$24",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948945459275"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Jazz Big Band—with guest artist Dann Zinn, renowned Bay Area saxophonist/flutist",
+   "date": "2027-03-14",
+   "time": "15:00",
+   "url": "https://events.ucsc.edu/event/jazz-big-band-with-dann-zinn/",
+   "price": "Free – $12",
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Photo-16x9-of-Dann-Zinn.png"
   },
   {
    "venue": "Rio Theatre",
@@ -12602,6 +12692,46 @@
    "price": null,
    "info": null,
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/Allison-Miller-cropped.jpg"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Spring Opera—A Gentleman’s Guide to Love and Murder",
+   "date": "2027-05-27",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/spring-opera-2027/2027-05-27/",
+   "price": null,
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Spring Opera—A Gentleman’s Guide to Love and Murder",
+   "date": "2027-05-28",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/spring-opera-2027/2027-05-28/",
+   "price": null,
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Spring Opera—A Gentleman’s Guide to Love and Murder",
+   "date": "2027-05-29",
+   "time": "19:30",
+   "url": "https://events.ucsc.edu/event/spring-opera-2027/2027-05-29/",
+   "price": null,
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
+  },
+  {
+   "venue": "UCSC Recital Hall",
+   "title": "UCSC Spring Opera—A Gentleman’s Guide to Love and Murder",
+   "date": "2027-05-30",
+   "time": "15:00",
+   "url": "https://events.ucsc.edu/event/spring-opera-2027/2027-05-30/",
+   "price": null,
+   "info": null,
+   "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Spotlight-gold-GettyImages-1409481113.jpg"
   },
   {
    "venue": "Kuumbwa Jazz",
