@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:38-08:00",
+ "updated": "2026-12-26T10:40-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -28,8 +28,8 @@
   },
   {
    "venue": "Cat Alley Street",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "count": 0
   },
   {
    "venue": "Felton Music Hall",
@@ -39,7 +39,7 @@
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 1
+   "count": 5
   },
   {
    "venue": "Abbott Square",
@@ -8344,6 +8344,16 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_9cbb403559fc4f7888f38aef1e23d69d~mv2.jpg\"]"
   },
   {
+   "venue": "Woodhouse",
+   "title": "Da 9Deez!!",
+   "date": "2026-12-26",
+   "time": "09:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "@da9deezofficial we keep it FRESH and FESTIVE always. In fact, we love poppin’ off during this season, not because of the holidays but…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1798304237194-BD6FAO4TSMR4SYFUNI0N/Da+9+Deez+Concert+Poster-2.png?format=750w"
+  },
+  {
    "venue": "Discretion Brewing",
    "title": "Junebug Bayer",
    "date": "2026-12-26",
@@ -8544,6 +8554,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1783092314422-DKWIM6OVB1SGXX76Q201/3608.jpg"
   },
   {
+   "venue": "Woodhouse",
+   "title": "BALLO LISCIO!!",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "LAST SHOW OF THE YEAR! 12/30 @woodhousebrews 6PM-9PM ••• BALLO LISCIO SANTA CRUZ is a community dance band led by mandolinist Maxwell…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1798305140508-K1RVIYYT7VD6C2CP1ST1/Andy+and+Max.jpg?format=750w"
+  },
+  {
    "venue": "Shanty Shack Brewing",
    "title": "Maxwell Goldfield Brown's \"Local Boys\"",
    "date": "2026-12-30",
@@ -8602,6 +8622,16 @@
    "price": "$15",
    "info": "Rockabilly",
    "image": "https://static.wixstatic.com/media/cc50de_809f613bc01b4b77bd101564846ae4a8~mv2.png"
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "New Year's Eve Pregame!!",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "New Year's Eve at Woodhouse! Featuring The Henry Warde Band & Kentucky Mule Thursday, December 31 | 5–9 PM | $10 Come by and celebrate…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1798305702588-VTPE105ORPYOCXVFDUJN/Henry+Warde.jpg?format=750w"
   },
   {
    "venue": "Cork & Fork",
@@ -8742,6 +8772,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791216928405-R9VRJ9EFZX7XFMB6TCRY/image1.png"
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "Papiba & Friends",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "Papiba & Friends at Woodhouse A night defined by rhythm, movement, and shared presence. Papiba brings a globally influenced,…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1741147916908-88ILJ1M8JQY6E5Q8VFHV/Screenshot+2025-03-04+at+8.09.25+PM.png?format=750w"
   },
   {
    "venue": "The Crepe Place",
@@ -11359,7 +11399,7 @@
    "date": "2027-02-25",
    "time": null,
    "url": "https://www.prekindle.com/event/35334-beats-antique-felton",
-   "price": "$35",
+   "price": "$45",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948899897112"
   },
