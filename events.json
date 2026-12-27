@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:40-08:00",
+ "updated": "2026-12-27T10:44-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -19,7 +19,7 @@
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 93
+   "count": 92
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -39,17 +39,17 @@
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 14
+   "count": 17
   },
   {
    "venue": "Discretion Brewing",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "venue": "Mission West",
@@ -64,7 +64,7 @@
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "venue": "UCSC Recital Hall",
@@ -89,7 +89,7 @@
   {
    "venue": "Henfling's Tavern",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "venue": "Ugly Mug",
@@ -104,7 +104,7 @@
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "venue": "Lumos Candlelight",
@@ -8704,6 +8704,16 @@
    "image": null
   },
   {
+   "venue": "Abbott Square",
+   "title": "The Casual Funk",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/the-casual-funk-1",
+   "price": null,
+   "info": "Santa Cruz-based band playing funk and funk-adjacent music.",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1798337961701-18LHNY2DYOED2FLPDFG1/CasualFunk.jpg"
+  },
+  {
    "venue": "Cork & Fork",
    "title": "Pink Lizards",
    "date": "2027-01-01",
@@ -8774,6 +8784,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791216928405-R9VRJ9EFZX7XFMB6TCRY/image1.png"
   },
   {
+   "venue": "Abbott Square",
+   "title": "MOTO",
+   "date": "2027-01-02",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/moto-1",
+   "price": null,
+   "info": "Don’t miss this powerhouse group of musicians live and free for all at Abbott Square Market",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1782529403289-5DDV1NOCSKGSVZMHMT1M/1-2.jpg"
+  },
+  {
    "venue": "Woodhouse",
    "title": "Papiba & Friends",
    "date": "2027-01-02",
@@ -8811,6 +8831,16 @@
    "url": "https://www.discretionbrewing.com/events/",
    "price": null,
    "info": "Live Music 3-5pm",
+   "image": null
+  },
+  {
+   "venue": "Cork & Fork",
+   "title": "Ten O’ Clock Lunch Band - Marla’s Birthday Bash!",
+   "date": "2027-01-03",
+   "time": "16:00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/ten-o-clock-lunch-band-marlas-birthday-bash",
+   "price": null,
+   "info": null,
    "image": null
   },
   {
@@ -8962,6 +8992,16 @@
    "price": null,
    "info": "Live Music 5:30-7:30pm",
    "image": null
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "Blü Egyptian",
+   "date": "2027-01-08",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/bl-egyptian",
+   "price": null,
+   "info": "This no-holds-barred jamband has ingrained themselves in the West Coast scene with their upbeat signature blend of Rock, Funk, Reggae,…",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1798341237081-N8BX2M1UUHF1YDDO7392/Blu+Egyptian.jpg"
   },
   {
    "venue": "Cork & Fork",
@@ -9194,6 +9234,16 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_32438fe746614673ae59c13f1f052d86~mv2.jpeg\"]"
   },
   {
+   "venue": "Cork & Fork",
+   "title": "Stormin’ Norman and the Cyclones",
+   "date": "2027-01-10",
+   "time": "16:00",
+   "url": "https://www.corkandforkcapitola.com/event-details-registration/stormin-norman-and-the-cyclones-3",
+   "price": null,
+   "info": null,
+   "image": null
+  },
+  {
    "venue": "El Vaquero Winery",
    "title": "Big Bad Wolf",
    "date": "2027-01-10",
@@ -9235,13 +9285,13 @@
   },
   {
    "venue": "Moe's Alley",
-   "title": "Moe's Alley Presents: Ana Popovic",
+   "title": "Moe's Alley Presents: Ana Popovic w/ The Preacher Boy Trio",
    "date": "2027-01-10",
    "time": "19:00",
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 6:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/02/37/44_Listings.jpg?v=3"
+   "image": "https://i.ticketweb.com/i/00/13/02/37/44_Listings.jpg?v=4"
   },
   {
    "venue": "Ugly Mug",
@@ -9392,6 +9442,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796059266043-QQ3CI65QOX19LFU6B6UK/Dan+Kocher+-+I+love+you+so+much+I+hope+you+die+first.jpg"
+  },
+  {
+   "venue": "Abbott Square",
+   "title": "Fully Charged",
+   "date": "2027-01-15",
+   "time": "18:00",
+   "url": "https://abbottsquaremarket.com/events/fully-charged",
+   "price": null,
+   "info": null,
+   "image": "https://static1.squarespace.com/static/63fea813188ad81e69c290b6/640d57544b6daa617dc08c86/6b3092488b2fec701589a33b/1798345331810/"
   },
   {
    "venue": "Cork & Fork",
@@ -9552,6 +9612,16 @@
    "price": "$25",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1796873471510-ELA5RIYZM2UT7YIE4WCO/IMG_1262.jpeg"
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "Los Pendejos Imbeciles Band",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "Los Pendejos Imbeciles Terrible name. Excellent taste in music. Santa Cruz's own Los Pendejos Imbeciles are bringing their unapologetic…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1798393601719-R71OXH8VP37FRUP92GO4/Los%2BPendejos.jpg?format=750w"
   },
   {
    "venue": "Santa Cruz Symphony",
@@ -9742,6 +9812,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1781648509301-N9RLBNRS7J0XO5ZRALHB/IMG_5716.jpg"
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "Square Dance Santa Cruz",
+   "date": "2027-01-21",
+   "time": "17:30",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "We are thrilled to return for our monthly SANTA CRUZ SQUARE DANCE ✨! 5:30pm old time tunes jam (bring your instrument!) This event is…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1774939556952-HYNUJ0I592RAWBKURA1Y/SQUARE+DANCE.jpg?format=750w"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -10292,6 +10372,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1778517934443-GFVDDVQRX6G3QN5KQWUO/3608.jpg"
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "OUTERNATIONAL!",
+   "date": "2027-01-29",
+   "time": "18:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "🔊OUTERNATIONAL🔊 Come vibe inside with Resident DJ SELECTA 7 @selecta7 • Reggae • Dancehall • Afrobeats • Reggaeton • Jungle • Dubstep •…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1798394380045-PXHV2LWSMEXQOVJIWGDH/Outernational+Selecta+Sound+Poster+%281%29.png?format=750w"
   },
   {
    "venue": "Shanty Shack Brewing",
@@ -11711,7 +11801,7 @@
    "url": "https://catalystclub.com/event/the-lemonheads-the-love-chant-tour/the-catalyst-atrium/santa-cruz-california/",
    "price": "$46.10",
    "info": "The Love Chant Tour | '90s Alternative Rock Classics, Timeless Hits & New Music · Doors: 7:30 pm Show: 8:30 pm · All Ages",
-   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-lemonheads-the-love-chant-tour.jpeg"
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/the-lemonheads-the-love-chant-tour-1.jpeg"
   },
   {
    "venue": "The Crepe Place",
