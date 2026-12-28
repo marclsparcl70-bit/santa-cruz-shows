@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-27T10:44-08:00",
+ "updated": "2026-12-28T15:41-08:00",
  "sources": [
   {
    "venue": "Catalyst",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "venue": "Rio Theatre",
@@ -39,17 +39,17 @@
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 7
+   "count": 10
   },
   {
    "venue": "Abbott Square",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "venue": "Discretion Brewing",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "venue": "Mission West",
@@ -59,12 +59,12 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "venue": "UCSC Recital Hall",
@@ -94,7 +94,7 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "venue": "The Sand Bar",
@@ -104,7 +104,7 @@
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "venue": "Lumos Candlelight",
@@ -9164,6 +9164,16 @@
    "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_f65803fd9fdb4342a28843dc5c6312b6~mv2.jpg\"]"
   },
   {
+   "venue": "Woodhouse",
+   "title": "Milk Frog | Woodhouse Brewery",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "Milk Frog Saturday, January 9, 2027 | Woodhouse Brewery Milk Frog brings together Santa Cruz musicians Mike Cross, Randy Darr, Paul…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1798443765576-RWH63QE7W2J9GDF1DTSZ/Milk+Frog+Brewery+Concert+Poster.png?format=750w"
+  },
+  {
    "venue": "Catalyst Atrium",
    "title": "Rage on Parade: Rage Against the Machine Experience w/ The Last Decade: Tribute to 90’s Alt Rock",
    "date": "2027-01-09",
@@ -9405,13 +9415,13 @@
   },
   {
    "venue": "The Crepe Place",
-   "title": "Storytellers In The Bar With Kay Craig & Michael Martyn",
+   "title": "Storytellers In The Bar With Kay Craig, Jamey Nelson & Michael Martyn",
    "date": "2027-01-14",
    "time": "19:00",
    "url": "https://www.thecrepeplace.com/shows-list/storytellers-in-the-bar-wednesday-july-8-7pm-free-show",
    "price": "FREE",
    "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796501636038-T8G2D2AR5D2JJRZN5WPL/StoryTellers+%239+SQ1++.jpg"
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1798481093014-9TXGUQ50B6NMU1XF5FO6/StoryTellers+%239+SQ1+.jpeg"
   },
   {
    "venue": "Moe's Alley",
@@ -9450,8 +9460,8 @@
    "time": "18:00",
    "url": "https://abbottsquaremarket.com/events/fully-charged",
    "price": null,
-   "info": null,
-   "image": "https://static1.squarespace.com/static/63fea813188ad81e69c290b6/640d57544b6daa617dc08c86/6b3092488b2fec701589a33b/1798345331810/"
+   "info": "Fully Charged is a high-energy cover band delivering crowd-favorite hits across pop-rock, punk, new wave, classic rock, and dance…",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1798404111566-OQWN9LI26EC6PNVJN6RN/fully+charged.jpg"
   },
   {
    "venue": "Cork & Fork",
@@ -9734,6 +9744,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1722789587235-IB79P2X684H6Z5SZOK5I/IMG_5575.jpeg"
   },
   {
+   "venue": "Woodhouse",
+   "title": "Figure Drawing",
+   "date": "2027-01-18",
+   "time": "18:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "New Year Vision Board Party with Sonja Brunner Tuesday, January 19, 2027 | Woodhouse Brewery Start the new year with a little…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1797616631750-UNOYFEZY5NLTR9GDEPC5/IMG_9923.jpg?format=750w"
+  },
+  {
    "venue": "Kuumbwa Jazz",
    "title": "Goldings / Bernstein / Stewart Organ Trio",
    "date": "2027-01-18",
@@ -9762,6 +9782,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1788727800433-SCQTASK6TTPFFVQC0XBX/Shirley%27s+Gig+%28+square+image+%29.jpeg"
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "New Year Vision Board Party with Sonja Brunner",
+   "date": "2027-01-19",
+   "time": "18:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "New Year Vision Board Party with Sonja Brunner Tuesday, January 19, 2027 | Woodhouse Brewery Start the new year with a little…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1798446633623-G50CI82V468ARC3LJZ7N/Screenshot+2026-12-28+002928.png?format=750w"
   },
   {
    "venue": "The Crepe Place",
@@ -9994,6 +10024,16 @@
    "image": "https://static.wixstatic.com/media/cc50de_92c7add9f9eb4ed5b10e686c5cdda9b5~mv2.png"
   },
   {
+   "venue": "The Crepe Place",
+   "title": "Rosebud",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "url": "https://www.thecrepeplace.com/shows-list/rosebud-friday-august-29-8pm-10",
+   "price": "$10",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1751133520127-U9N9PA1DY07MX5ZDZVRS/download.jpg"
+  },
+  {
    "venue": "Kuumbwa Jazz",
    "title": "Vijay Iyer + Wadada Leo Smith: Defiant Life",
    "date": "2027-01-23",
@@ -10035,13 +10075,13 @@
   },
   {
    "venue": "The Crepe Place",
-   "title": "Rosebud",
+   "title": "Nucleus",
    "date": "2027-01-23",
-   "time": "20:00",
-   "url": "https://www.thecrepeplace.com/shows-list/rosebud-friday-august-29-8pm-10",
+   "time": "21:00",
+   "url": "https://www.thecrepeplace.com/shows-list/nucleus-wednesday-december-2-8pm-10",
    "price": "$10",
    "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1751133520127-U9N9PA1DY07MX5ZDZVRS/download.jpg"
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1791908043056-II4LMSKUAL39AMQ3DKL2/IMG_6091.JPEG"
   },
   {
    "venue": "Felton Music Hall",
@@ -10874,6 +10914,16 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/11/Damir-jpg-CROPPED.jpg"
   },
   {
+   "venue": "Catalyst Atrium",
+   "title": "Topshakaz/Braddahoodz with Shakamon",
+   "date": "2027-02-07",
+   "time": "20:00",
+   "url": "https://catalystclub.com/event/topshakaz-braddahoodz-with-shakamon/the-catalyst-atrium/santa-cruz-california/",
+   "price": "$34.27",
+   "info": "Doors: 7 pm Show: 8 pm · Ages 21 and up",
+   "image": "https://catalystclub.com/wp-content/uploads/2026/12/topshakaz-braddahoodz-with-shakamon.jpeg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Andy Falco & Travis Book Jerry Garcia",
    "date": "2027-02-07",
@@ -11442,6 +11492,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1784302984167-11I7LKDHZ9LD7TLJC02U/IMG_5716.jpg"
+  },
+  {
+   "venue": "Ugly Mug",
+   "title": "Trinity Mei & Ray Wolff with Lucas Lawson",
+   "date": "2027-02-24",
+   "time": "19:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2027/2/24/trinity-mei-ray-wolff-lucas-lawson",
+   "price": "$20",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1798481707470-W45BAMG6CQZ5HPBXHTDO/IMG_1293.jpeg"
   },
   {
    "venue": "Felton Music Hall",
