@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:41-08:00",
+ "updated": "2026-12-29T13:05-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -14,12 +14,12 @@
   {
    "venue": "Rio Theatre",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 92
+   "count": 96
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -59,7 +59,7 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "venue": "Shanty Shack",
@@ -94,7 +94,7 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "venue": "The Sand Bar",
@@ -8981,7 +8981,7 @@
    "url": "https://www.thecrepeplace.com/shows-list/why-juliet-lives-dionysus-thursday-january-7-8pm-10",
    "price": "$10",
    "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1797733218972-XS5L2CBHZIARR42F2AZT/images.jpg"
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1798563586017-2DD3KFKMRDJCA61CE0FY/IMG_0930.png"
   },
   {
    "venue": "Discretion Brewing",
@@ -9314,6 +9314,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1582667882624-7EFCIHYF44QAVWLQBHYF/IMG-1043.jpg"
   },
   {
+   "venue": "The Crepe Place",
+   "title": "Craft & Sip",
+   "date": "2027-01-11",
+   "time": "18:30",
+   "url": "https://www.thecrepeplace.com/shows-list/holiday-craft-sip-monday-december-7-from-6-to-9pm",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1798564900229-1AH9CMXUI6SXW7E7ZR9A/Beaded+Embroidery+%28Instagram+Post+%2845%29%29+-+1.png"
+  },
+  {
    "venue": "Kuumbwa Jazz",
    "title": "Nora Brown with Stephanie Coleman + Hannah Lee Thompson",
    "date": "2027-01-11",
@@ -9342,6 +9352,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1748373195041-Q16RK3BHVG5883FSP0I6/Screenshot%2B2025-01-13%2Bat%2B11.52.46%E2%80%AFAM.png"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Funk Face",
+   "date": "2027-01-12",
+   "time": "20:00",
+   "url": "https://www.thecrepeplace.com/shows-list/funk-face-tuesday-december-12-8pm-10",
+   "price": "$10",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1798561218144-T25XDDN6R3PQRO3EAOH6/channels4_profile.jpg"
   },
   {
    "venue": "The Crepe Place",
@@ -10894,6 +10914,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949006704145"
   },
   {
+   "venue": "Rio Theatre",
+   "title": "Bay of Life: Here and Now",
+   "date": "2027-02-07",
+   "time": "15:00",
+   "url": "https://www.riotheatre.com/events-2/2027/2/lbayoflife",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1798575102968-2H82079PYG6VF28Y5MWF/2027+BOL+Event+Poster_B%26W_SM.jpg"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "Grateful",
    "date": "2027-02-07",
@@ -11152,6 +11182,16 @@
    "price": "$32",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948924718234"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Grateful",
+   "date": "2027-02-14",
+   "time": "18:00",
+   "url": "https://www.thecrepeplace.com/shows-list/sunday-march-16-6-9pm-in-the-garden-grateful-sundays-with-the-hartle-gold-band-10-at-the-door-bcmcw-smpmp-pjf4m-ez6xm-nchcm-nneap",
+   "price": "$20",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1744153287513-NK2AL6S1V4GKHQ12JFXI/thumbnail_Image.jpg"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -11424,6 +11464,16 @@
    "image": "https://i.ticketweb.com/i/00/13/70/45/63_Listings.jpg?v=3"
   },
   {
+   "venue": "The Crepe Place",
+   "title": "Sunday, 6-9pm in the Garden Grateful Sunday with MATT HARTLE AND THE HARTLE GOLD BAND! $20 at the door",
+   "date": "2027-02-21",
+   "time": "18:00",
+   "url": "https://www.thecrepeplace.com/shows-list/sunday-march-16-6-9pm-in-the-garden-grateful-sundays-with-the-hartle-gold-band-10-at-the-door-bcmcw-smpmp-pjf4m-ez6xm-nchcm-nneap-4wlx7",
+   "price": "$20",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1744153382704-QXGQDAB5O32SV8GT66RY/thumbnail_Image.jpg"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Fink",
    "date": "2027-02-21",
@@ -11554,6 +11604,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948899897112"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "Rasquache Liberation Front",
+   "date": "2027-02-26",
+   "time": "18:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b2463dd38092a656dd1a6bd",
+   "price": "$10",
+   "info": "Cumbia, Salsa Tex Mex, Rock, Originals",
+   "image": "https://static.wixstatic.com/media/cc50de_8f035712509e44cdb320b6c3c89afd8e~mv2.png"
+  },
+  {
    "venue": "Kuumbwa Jazz",
    "title": "World Class Music Live Presents: DVT – Traveling Shoes",
    "date": "2027-02-26",
@@ -11672,6 +11732,16 @@
    "price": null,
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1793385291982-LUYERC564L75FU359XZZ/banff-2027-1200x800.jpg"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Grateful",
+   "date": "2027-02-28",
+   "time": "18:00",
+   "url": "https://www.thecrepeplace.com/shows-list/7cbsw7m4a9bt49ekhycyeh57c8fe4t",
+   "price": "$20",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1748370448090-C4NWKDQETMICX0CYE500/thumbnail_Image.jpg"
   },
   {
    "venue": "Felton Music Hall",
