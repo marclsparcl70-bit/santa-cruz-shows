@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:05-08:00",
+ "updated": "2026-12-30T15:26-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -34,12 +34,12 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 60
+   "count": 59
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "venue": "Abbott Square",
@@ -59,7 +59,7 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "venue": "Shanty Shack",
@@ -8604,16 +8604,6 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948981082027"
   },
   {
-   "venue": "Abbott Square",
-   "title": "NYE Joint Chiefs with Father Taj DJ Sparkle and Nola Cruz",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "url": "https://abbottsquaremarket.com/events/nye-joint-chiefs-with-father-taj-dj-sparkle-and-nola-cruz",
-   "price": null,
-   "info": "It’s our final show of the year! Come ring in 2027 with us, The Joint Chiefs, Father Taj, DJ Sparkle and Nola Cruz. Always free and all…",
-   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1797737425567-ISXCKW1DB2NM1RPI0EEH/NYE+IG.png"
-  },
-  {
    "venue": "El Vaquero Winery",
    "title": "New Years Eve Party with El Brick",
    "date": "2026-12-31",
@@ -8665,13 +8655,13 @@
   },
   {
    "venue": "Moe's Alley",
-   "title": "Moe's Alley's NYE Bash with Wooster + Mr. Bounceman",
+   "title": "Moe's Alley's NYE Bash with Wooster + Mr. Bounceman ***SOLD OUT - THANK YOU!*",
    "date": "2026-12-31",
    "time": "21:00",
    "url": "https://moesalley.com/calendar",
    "price": null,
    "info": "Doors 8:00 PM",
-   "image": "https://i.ticketweb.com/i/00/13/03/10/44_Listings.jpg?v=8"
+   "image": "https://i.ticketweb.com/i/00/13/03/10/44_Listings.jpg?v=9"
   },
   {
    "venue": "The Crepe Place",
@@ -8684,6 +8674,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1795544641178-BFZZS3ORB41X4XHLZO10/images.jpg"
   },
   {
+   "venue": "Abbott Square",
+   "title": "Nye indoor concert - the joint chiefs",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "url": "https://abbottsquaremarket.com/events/nye-joint-chiefs-with-father-taj-dj-sparkle-and-nola-cruz",
+   "price": null,
+   "info": "Rain can’t stop us - we’re moving this thing inside. Come dance! As the Joint Chiefs take us into the new year. The previously planned…",
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1798668379817-IYLAERFUDPCB6FN3MECT/NYE+IG.png"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Wolf Jett & Boot Juice",
    "date": "2026-12-31",
@@ -8692,6 +8692,16 @@
    "price": "$27",
    "info": "with Boot Juice",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948917785061"
+  },
+  {
+   "venue": "Woodhouse",
+   "title": "Close New Years Day!",
+   "date": "2027-01-01",
+   "time": "00:00",
+   "url": "https://www.woodhousebrews.com/calendar",
+   "price": null,
+   "info": "Woodhouse will be closed on New Year’s Day. We hope everyone has a little time to reflect on community, their place in the world, and…",
+   "image": "https://images.squarespace-cdn.com/content/v1/5b823724f93fd456200b626e/1798641906420-277BGSQU4D2H9XGJ1ETS/image1.jpeg?format=750w"
   },
   {
    "venue": "Discretion Brewing",
@@ -8850,7 +8860,7 @@
    "time": "16:00",
    "url": "https://reservations.elvaquerowinery.com/events/6b2058328e7320c9c2734920",
    "price": "$10",
-   "info": "CCR",
+   "info": "CCR · Food: Corralitos Pizza!",
    "image": "https://static.wixstatic.com/media/cc50de_607755a9948f4464b699a6667cca16ca~mv2.jpg"
   },
   {
@@ -9385,7 +9395,7 @@
   },
   {
    "venue": "The Crepe Place",
-   "title": "The Litch Brothers",
+   "title": "The Litch Brothers, The Chanterelles",
    "date": "2027-01-13",
    "time": "20:00",
    "url": "https://www.ticketweb.com/event/the-litch-brothers-the-crepe-place-tickets/15068523?pl=thecrepeplace",
@@ -9481,7 +9491,7 @@
    "url": "https://abbottsquaremarket.com/events/fully-charged",
    "price": null,
    "info": "Fully Charged is a high-energy cover band delivering crowd-favorite hits across pop-rock, punk, new wave, classic rock, and dance…",
-   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1798404111566-OQWN9LI26EC6PNVJN6RN/fully+charged.jpg"
+   "image": "https://images.squarespace-cdn.com/content/v1/63fea813188ad81e69c290b6/1798673077021-E6FAJWDHVA4YDVVTCOL6/Fully+Charged+Five-Person+Rock+Poster.png"
   },
   {
    "venue": "Cork & Fork",
@@ -11664,6 +11674,16 @@
    "image": "https://events.ucsc.edu/wp-content/uploads/2026/11/Placeholder-image-for-family-opera.jpg"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "Touch’d Too Much (AC/DC Tribute Band)",
+   "date": "2027-02-27",
+   "time": "17:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b2465cf6844fc69a3d1a6bb",
+   "price": "$10",
+   "info": null,
+   "image": "https://static.wixstatic.com/media/cc50de_371f0ae22e4c417fa61b49087e1cd752~mv2.png"
+  },
+  {
    "venue": "Rio Theatre",
    "title": "Banff Centre Mountain Film Festival World Tour 2027",
    "date": "2027-02-27",
@@ -12055,13 +12075,13 @@
   },
   {
    "venue": "The Crepe Place",
-   "title": "Flat Sun Society, Rio And The Soup",
+   "title": "Wysteria, Chrysalis, Lotus",
    "date": "2027-03-12",
    "time": "20:00",
-   "url": "https://www.thecrepeplace.com/shows-list/flat-sun-society-friday-november-13-8pm-15",
+   "url": "https://www.thecrepeplace.com/shows-list/wysteria-chrisalys-lotus-friday-march-12-8pm-10",
    "price": "$10",
    "info": null,
-   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1782916269103-9BL7E94D7CFV52XR90ZC/Artist.png"
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1798585461957-QY1M775I1N6HIBF2C52T/profilepic.png"
   },
   {
    "venue": "Felton Music Hall",
@@ -12182,6 +12202,16 @@
    "price": "$55",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948955140872"
+  },
+  {
+   "venue": "The Crepe Place",
+   "title": "Squirrels Of Wisdom",
+   "date": "2027-03-19",
+   "time": "17:30",
+   "url": "https://www.thecrepeplace.com/shows-list/squirrels-of-wisdom-saturday-september-27-5-to-7pm-on-the-garden-stage-free-show",
+   "price": "FREE",
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1752248029707-0DCMW19BAMBZSR0Y2TSR/51fVxIDLNhL._UXNaN_FMjpg_QL85_.jpg"
   },
   {
    "venue": "Lumos Candlelight",
