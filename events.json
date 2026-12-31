@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:26-08:00",
+ "updated": "2026-12-31T12:48-08:00",
  "sources": [
   {
    "venue": "Catalyst",
@@ -9,17 +9,17 @@
   {
    "venue": "Moe's Alley",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "venue": "Rio Theatre",
    "ok": true,
-   "count": 23
+   "count": 25
   },
   {
    "venue": "The Crepe Place",
    "ok": true,
-   "count": 96
+   "count": 94
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -34,12 +34,12 @@
   {
    "venue": "Felton Music Hall",
    "ok": true,
-   "count": 59
+   "count": 58
   },
   {
    "venue": "Woodhouse",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "venue": "Abbott Square",
@@ -59,12 +59,12 @@
   {
    "venue": "El Vaquero Winery",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "venue": "Shanty Shack",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "venue": "UCSC Recital Hall",
@@ -94,7 +94,7 @@
   {
    "venue": "Ugly Mug",
    "ok": true,
-   "count": 14
+   "count": 23
   },
   {
    "venue": "The Sand Bar",
@@ -104,7 +104,7 @@
   {
    "venue": "Cork & Fork",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "venue": "Lumos Candlelight",
@@ -8689,7 +8689,7 @@
    "date": "2026-12-31",
    "time": null,
    "url": "https://www.prekindle.com/event/52489-wolf-jett-and-boot-juice-felton",
-   "price": "$27",
+   "price": "$40",
    "info": "with Boot Juice",
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948917785061"
   },
@@ -8734,6 +8734,16 @@
    "image": null
   },
   {
+   "venue": "Shanty Shack Brewing",
+   "title": "The Baytals",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "url": "https://www.shantyshackbrewing.com/events",
+   "price": null,
+   "info": "New years day reggae. Get the year started right with some reggae from the Baytals. Irie Roots Reggae from San Jose, California! The…",
+   "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_f8b79b078cd34d2a9e3ecab2a7a18174~mv2.jpeg\"]"
+  },
+  {
    "venue": "Felton Music Hall",
    "title": "Fleetwood Macrame (Two Nights)",
    "date": "2027-01-01",
@@ -8752,6 +8762,16 @@
    "price": "FREE",
    "info": null,
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1779328754020-XIGGI6V64C7EPPZN65S2/IMG_6045.JPG"
+  },
+  {
+   "venue": "Ugly Mug",
+   "title": "Hot Club Soquel",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2027/1/9/hot-club-soquel-ygda8",
+   "price": null,
+   "info": "Hot Club Soquel Gerard Egan, Carolyn Sills & Neal Curran",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/bbb31bd5-4ccb-457c-8ee5-f9397926d5f7/IMG_5253.jpg"
   },
   {
    "venue": "Shanty Shack Brewing",
@@ -8974,16 +8994,6 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1796336549976-UCBB2U72NXE92TZFWSSX/Trolley-Drops-2-840x840.jpg"
   },
   {
-   "venue": "Shanty Shack Brewing",
-   "title": "The P$ycho-Nauts Collective",
-   "date": "2027-01-07",
-   "time": "18:00",
-   "url": "https://www.shantyshackbrewing.com/events",
-   "price": null,
-   "info": "Live hip hop band from Santa Cruz",
-   "image": "[\"https:\\/\\/static.wixstatic.com\\/media\\/7502f1_822e16d9e0534ab0aef23ccfcb2e1428~mv2.jpg\"]"
-  },
-  {
    "venue": "The Crepe Place",
    "title": "Why?, Juliet Lives, Dionysus",
    "date": "2027-01-07",
@@ -9112,6 +9122,16 @@
    "price": "$15",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948960889862"
+  },
+  {
+   "venue": "Ugly Mug",
+   "title": "Hot Club Soquel",
+   "date": "2027-01-09",
+   "time": "11:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2027/1/9/hot-club-soquel",
+   "price": null,
+   "info": "Hot Club Soquel Gerard Egan, Carolyn Sills & Neal Curran",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/bbb31bd5-4ccb-457c-8ee5-f9397926d5f7/IMG_5253.jpg"
   },
   {
    "venue": "Discretion Brewing",
@@ -9584,6 +9604,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948924742010"
   },
   {
+   "venue": "Ugly Mug",
+   "title": "Hot Club Soquel",
+   "date": "2027-01-16",
+   "time": "11:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2027/1/9/hot-club-soquel-4r3bn",
+   "price": null,
+   "info": "Hot Club Soquel Gerard Egan, Carolyn Sills & Neal Curran",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/bbb31bd5-4ccb-457c-8ee5-f9397926d5f7/IMG_5253.jpg"
+  },
+  {
    "venue": "Shanty Shack Brewing",
    "title": "Rosebud",
    "date": "2027-01-16",
@@ -10022,6 +10052,16 @@
    "price": "$40",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948998763123"
+  },
+  {
+   "venue": "Ugly Mug",
+   "title": "Hot Club Soquel",
+   "date": "2027-01-23",
+   "time": "11:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2027/1/9/hot-club-soquel-4r3bn-3zty6",
+   "price": null,
+   "info": "Hot Club Soquel Gerard Egan, Carolyn Sills & Neal Curran",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/bbb31bd5-4ccb-457c-8ee5-f9397926d5f7/IMG_5253.jpg"
   },
   {
    "venue": "Shanty Shack Brewing",
@@ -10524,6 +10564,16 @@
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527948991741297"
   },
   {
+   "venue": "Ugly Mug",
+   "title": "Hot Club Soquel",
+   "date": "2027-01-30",
+   "time": "11:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2027/1/9/hot-club-soquel-tkgxs",
+   "price": null,
+   "info": "Hot Club Soquel Gerard Egan, Carolyn Sills & Neal Curran",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1798749000043-33ET20EGII92DEXVZ30M/IMG_5253.jpg"
+  },
+  {
    "venue": "Shanty Shack Brewing",
    "title": "The Beer Scouts",
    "date": "2027-01-30",
@@ -11004,6 +11054,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1737066344818-HPE2P1BRPNT0YJSWIL9J/Screenshot+2025-01-13+at+11.52.46%E2%80%AFAM.png"
   },
   {
+   "venue": "Ugly Mug",
+   "title": "Jim Malcolm Trio",
+   "date": "2027-02-09",
+   "time": "19:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/2027/2/9/jim-malcolm-trio",
+   "price": "$29",
+   "info": "one of the best in Scotland in any style Jim Malcolm Trio",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1798684842841-W5AF1CVUEJQTSG66AT22/Jim+Malcolm.jpg"
+  },
+  {
    "venue": "Catalyst Atrium",
    "title": "Vincen García",
    "date": "2027-02-09",
@@ -11134,6 +11194,16 @@
    "image": "https://www.kuumbwajazz.org/wp-content/uploads/2026/04/water-tower-JPG.jpg"
   },
   {
+   "venue": "Rio Theatre",
+   "title": "Melvin Seals/ Stanley Jordan",
+   "date": "2027-02-12",
+   "time": "19:30",
+   "url": "https://www.riotheatre.com/events-2/2027/2/12/melvinseals",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1798743469639-JC92650HW3N97HDUGVVR/Poster+reduced.jpg"
+  },
+  {
    "venue": "Moe's Alley",
    "title": "Moe's Alley Presents: Eddie 9V w/ Jesse Roper",
    "date": "2027-02-12",
@@ -11204,6 +11274,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/5f371a0781c3fe6a3e650a90/1744153287513-NK2AL6S1V4GKHQ12JFXI/thumbnail_Image.jpg"
   },
   {
+   "venue": "Ugly Mug",
+   "title": "Open Mic",
+   "date": "2027-02-15",
+   "time": "17:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/cz8b24bth5jr757-fbf9s-ryjfl",
+   "price": null,
+   "info": "Every Monday, Soquel Comes Alive At 5 with Ugly Mug Soquel’s Open Mic!",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1582667882624-7EFCIHYF44QAVWLQBHYF/IMG-1043.jpg"
+  },
+  {
    "venue": "Kuumbwa Jazz",
    "title": "Hamilton de Holanda Trio",
    "date": "2027-02-15",
@@ -11257,7 +11337,7 @@
    "venue": "Rio Theatre",
    "title": "Wade in the Water: Black Aquatic Heritage Part II",
    "date": "2027-02-17",
-   "time": "15:00",
+   "time": "18:00",
    "url": "https://www.riotheatre.com/events-2/2027/2/14/wadeinthewater",
    "price": null,
    "info": null,
@@ -11492,6 +11572,16 @@
    "price": "$20",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949018008670"
+  },
+  {
+   "venue": "Ugly Mug",
+   "title": "Open Mic",
+   "date": "2027-02-22",
+   "time": "17:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/sd7h6f3rnmdl2wm",
+   "price": null,
+   "info": "Every Monday, Soquel Comes Alive At 5 with Ugly Mug Soquel’s Open Mic!",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1722789587235-IB79P2X684H6Z5SZOK5I/IMG_5575.jpeg"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -11754,6 +11844,16 @@
    "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1793385291982-LUYERC564L75FU359XZZ/banff-2027-1200x800.jpg"
   },
   {
+   "venue": "El Vaquero Winery",
+   "title": "Mick Adams Band",
+   "date": "2027-02-28",
+   "time": "16:00",
+   "url": "https://reservations.elvaquerowinery.com/events/6b2467af3ca116aac0d1a6bf",
+   "price": "$10",
+   "info": null,
+   "image": "https://static.wixstatic.com/media/cc50de_f51371bcf2324426a572972e9c68e1ee~mv2.png"
+  },
+  {
    "venue": "The Crepe Place",
    "title": "Grateful",
    "date": "2027-02-28",
@@ -11772,6 +11872,16 @@
    "price": "$36",
    "info": null,
    "image": "https://d1yf68t7nbxlyn.cloudfront.net/image/id/-2852527949015643721"
+  },
+  {
+   "venue": "Ugly Mug",
+   "title": "Open Mic",
+   "date": "2027-03-01",
+   "time": "17:00",
+   "url": "https://www.cafeugly.com/live-music-the-mug/3w5hyl2zmky48hp-g472b-tjga9-86xwe-6y6lr-n36m2-36g32",
+   "price": null,
+   "info": "Every Monday, Soquel Comes Alive At 5 with Ugly Mug Soquel’s Open Mic!",
+   "image": "https://images.squarespace-cdn.com/content/v1/5bfb76e5ee1759eea45278af/1659745768360-467A03DN65LT33H00XGW/CEF4DAC8-B6A7-4D4F-ABA4-33DBCBAA8835.jpg"
   },
   {
    "venue": "Kuumbwa Jazz",
@@ -12782,6 +12892,16 @@
    "price": null,
    "info": "Classical Series Concert 5 · Civic Auditorium",
    "image": null
+  },
+  {
+   "venue": "Rio Theatre",
+   "title": "Willie Barcena",
+   "date": "2027-05-01",
+   "time": "20:00",
+   "url": "https://www.riotheatre.com/events-2/2027/5/1/williebarcena",
+   "price": null,
+   "info": null,
+   "image": "https://images.squarespace-cdn.com/content/v1/550c8816e4b07f1da6705ffa/1798742564931-6T7AP8FYKQ5B5FJVKIGE/2027.05.01+RIO+THEATRE+FLYER+ONLY+WILLIE.jpg"
   },
   {
    "venue": "Kuumbwa Jazz",
